@@ -38,12 +38,12 @@ publishedAt: '2026-09-07T18:00:33+02:00'
 
 ## Przygotowanie
 
-1. Składniki na ciasto zagnieść i schłodzić.
-2. Rozwałkować ciasto, przełożyć do formy i ponakłuwać widelcem.
-3. Piecz 40min w 180°C.
-4. Owoce podgrzać w rondelku z cukrem i mąką ziemniaczaną.
-5. Wyłożyć owoce na upieczony spód.
-6. Śmietankę podgrzać i rozpuścić w niej czekoladę.
-7. Wylać czekoladową masę na wierzch ciasta.
-8. Pozostawić w lodówce do zastygnięcia.
+1. Składniki na ciasto zagnieć i schłodź.
+2. Rozwałkuj ciasto, przełóż do formy i ponakłuwaj widelcem.
+3. Piecz 40 minut w temperaturze 180°C.
+4. Owoce podgrzej w rondelku z cukrem i mąką ziemniaczaną.
+5. Wyłóż owoce na upieczony spód.
+6. Śmietankę podgrzej i rozpuść w niej czekoladę.
+7. Wylej czekoladową masę na wierzch ciasta.
+8. Pozostaw w lodówce do zastygnięcia.
 9. Gotowe, smacznego!

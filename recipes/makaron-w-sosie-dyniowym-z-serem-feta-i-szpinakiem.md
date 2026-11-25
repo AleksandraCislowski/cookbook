@@ -39,15 +39,15 @@ publishedAt: '2026-10-11T18:16:24+02:00'
 
 ## Przygotowanie
 
-1. Makaron lub kluski ugotować zgodnie z instrukcją na opakowaniu.
-2. Kurczaka pokroić w kostkę, doprawić solą, pieprzem, czosnkiem granulowanym i papryką słodką wędzoną.
-3. Cebulę pokroić w kostkę, a czosnek posiekać lub przecisnąć przez praskę.
-4. Do blendera dodać purée z dyni, serek topiony, fetę i wodę. Zblendować na gładki sos.
-5. Na dużej patelni podsmażyć cebulę, dodać kurczaka i smażyć, aż będzie złocisty i ugotowany w środku. Pod koniec dodać czosnek.
-6. Kurczaka zalać sosem dyniowym i wymieszać.
-7. Doprawić gałką muszkatołową, solą i pieprzem.
-8. Dodać szpinak i podgrzewać chwilę, aż zmięknie.
-9. Dodać ugotowany makaron lub kluski i wymieszać z sosem.
+1. Makaron lub kluski ugotuj zgodnie z instrukcją na opakowaniu.
+2. Kurczaka pokrój w kostkę, dopraw solą, pieprzem, czosnkiem granulowanym i papryką słodką wędzoną.
+3. Cebulę pokrój w kostkę, a czosnek posiekaj lub przeciśnij przez praskę.
+4. Do blendera dodaj purée z dyni, serek topiony, fetę i wodę. Zblenduj na gładki sos.
+5. Na dużej patelni podsmaż cebulę, dodaj kurczaka i smaż, aż będzie złocisty i ugotowany w środku. Pod koniec dodaj czosnek.
+6. Kurczaka zalej sosem dyniowym i wymieszaj.
+7. Dopraw gałką muszkatołową, solą i pieprzem.
+8. Dodaj szpinak i podgrzewaj chwilę, aż zmięknie.
+9. Dodaj ugotowany makaron lub kluski i wymieszaj z sosem.
 10. Gotowe, smacznego!
 
 ## Notatki

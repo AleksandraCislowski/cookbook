@@ -30,13 +30,13 @@ publishedAt: '2026-09-06T08:24:04+02:00'
 
 ## Przygotowanie
 
-1. Żelatynę wsypać do zimnej wody i odstawić, aż napęcznieje.
-2. Napęczniałą żelatynę rozpuścić w kąpieli wodnej.
-3. Śmietankę zagotować z cukrem waniliowym.
-4. Dodać żelatynę i dokładnie wymieszać.
-5. Przełożyć masę do pucharków.
-6. Zostawić w lodówce na 2-3 godziny.
-7. Udekorować dżemem, owocami albo ulubionymi dodatkami.
+1. Żelatynę wsyp do zimnej wody i odstaw, aż napęcznieje.
+2. Napęczniałą żelatynę rozpuść w kąpieli wodnej.
+3. Śmietankę zagotuj z cukrem waniliowym.
+4. Dodaj żelatynę i dokładnie wymieszaj.
+5. Przełóż masę do pucharków.
+6. Zostaw w lodówce na 2–3 godziny.
+7. Udekoruj dżemem, owocami albo ulubionymi dodatkami.
 8. Gotowe, smacznego!
 
 ## Notatki

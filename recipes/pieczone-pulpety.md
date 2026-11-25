@@ -35,13 +35,13 @@ publishedAt: '2026-06-23T07:33:47+02:00'
 
 ## Przygotowanie
 
-1. Do miski włożyć surowe mięso mielone, dodać przyprawy wg uznania.
-2. Paprykę i cebulę pokroić w drobną kostkę, dodać do mięsa.
-3. Dodać odsączoną kukurydzę, wbić jedno jajko.
-4. Całość farszu dobrze wyrobić ręką, następnie tworzyć średniej wielkości pulpety.
-5. Rozgrzać Ninja Cooker przez 5 minut na 200°C na programie Air Crisp.
-6. Gotowe pulpeciki ułożyć na dwupoziomowej kratce, zwracając uwagę, aby były pomiędzy nimi wolne przestrzenie.
-7. Ustaw Air Crisp na tej samej temperaturze i piecz przez około 17 minut.
+1. Do miski włóż surowe mięso mielone, dodaj przyprawy według uznania.
+2. Paprykę i cebulę pokrój w drobną kostkę, dodaj do mięsa.
+3. Dodaj odsączoną kukurydzę, wbij jedno jajko.
+4. Wyrób farsz dłonią i uformuj pulpety średniej wielkości.
+5. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 200°C w programie Air Crisp.
+6. Ułóż pulpety na dwupoziomowej kratce, zostawiając między nimi odstępy.
+7. Ustaw Air Crisp w tej samej temperaturze i piecz przez około 17 minut.
 8. Gotowe, smacznego!
 
 ## Notatki

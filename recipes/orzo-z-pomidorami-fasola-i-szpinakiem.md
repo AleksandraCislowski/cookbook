@@ -38,11 +38,11 @@ publishedAt: '2026-07-19T19:25:29+02:00'
 
 ## Przygotowanie
 
-1. Cebulę posiekać w drobną kostkę, podsmażyć na odrobinie oliwy z czosnkiem przeciśniętym przez praskę oraz keczupem.
-2. Dodać pokrojone w kawałki pomidory. Doprawić solą, pieprzem i papryką według uznania.
-3. Dodać suchy makaron orzo oraz fasolę, dalej podsmażać.
-4. Dodać passatę pomidorową oraz szpinak i dobrze wymieszać.
-5. Następnie dolać bulion i gotować na małym ogniu około 8 minut ciągle mieszając, aż makaron napęcznieje i wchłonie cały płyn.
+1. Cebulę posiekaj w drobną kostkę, podsmaż na odrobinie oliwy z czosnkiem przeciśniętym przez praskę oraz keczupem.
+2. Dodaj pokrojone w kawałki pomidory. Dopraw solą, pieprzem i papryką według uznania.
+3. Dodaj suchy makaron orzo oraz fasolę, dalej podsmażaj.
+4. Dodaj passatę pomidorową oraz szpinak i dobrze wymieszaj.
+5. Następnie dolej bulion i gotuj na małym ogniu około 8 minut, cały czas mieszając, aż makaron napęcznieje i wchłonie cały płyn.
 6. Gotowe, smacznego!
 
 ## Notatki

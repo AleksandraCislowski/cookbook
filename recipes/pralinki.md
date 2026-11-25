@@ -26,12 +26,12 @@ publishedAt: '2026-09-07T18:00:42+02:00'
 
 ## Przygotowanie
 
-1. Do rondelka wlać śmietankę, dodać masło i pokruszoną czekoladę.
-2. Podgrzewać do połączenia się składników, nie doprowadzając do zagotowania.
-3. Masę dobrze schłodzić.
-4. Z chłodnej masy formować kulki.
-5. Obtoczyć pralinki w kakao, wiórkach kokosowych albo innej posypce.
-6. Przechowywać w lodówce.
+1. Do rondelka wlej śmietankę, dodaj masło i pokruszoną czekoladę.
+2. Podgrzewaj do połączenia się składników, nie doprowadzając do zagotowania.
+3. Masę dobrze schłodź.
+4. Z chłodnej masy formuj kulki.
+5. Obtocz pralinki w kakao, wiórkach kokosowych albo innej posypce.
+6. Przechowuj w lodówce.
 7. Gotowe, smacznego!
 
 ## Notatki

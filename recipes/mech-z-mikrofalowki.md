@@ -28,10 +28,10 @@ publishedAt: '2026-09-07T18:01:07+02:00'
 
 ## Przygotowanie
 
-1. Wszystkie składniki wymieszać w miseczce.
-2. Dodać barwnik spożywczy według uznania i ponownie wymieszać.
-3. Grzać w mikrofalówce 2min w 750W albo 2,5min w 700W.
-4. Po wystudzeniu porwać albo pokruszyć na kawałki do dekoracji.
+1. Wszystkie składniki wymieszaj w miseczce.
+2. Dodaj barwnik spożywczy według uznania i ponownie wymieszaj.
+3. Podgrzewaj w mikrofalówce przez 2 minuty przy mocy 750W albo przez 2 minuty i 30 sekund przy mocy 700W.
+4. Po wystudzeniu porwij albo pokrusz na kawałki do dekoracji.
 5. Gotowe, smacznego!
 
 ## Notatki

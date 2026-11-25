@@ -27,11 +27,11 @@ publishedAt: '2026-09-07T18:02:33+02:00'
 
 ## Przygotowanie
 
-1. Białko jajka ubić trzepaczką z wodą.
-2. Dodać odżywkę białkową, kakao i słodzik.
-3. Wymieszać na jednolitą masę.
-4. Przełożyć do natłuszczonego kubeczka.
-5. Grzać w mikrofalówce 45s w 700W.
+1. Białko jajka ubij trzepaczką z wodą.
+2. Dodaj odżywkę białkową, kakao i słodzik.
+3. Wymieszaj na jednolitą masę.
+4. Przełóż do natłuszczonego kubeczka.
+5. Podgrzewaj w mikrofalówce przez 45 sekund przy mocy 700W.
 6. Gotowe, smacznego!
 
 ## Notatki

@@ -37,13 +37,13 @@ publishedAt: '2026-06-23T07:09:57+02:00'
 
 ## Przygotowanie
 
-1. Odciąć wierzch każdej z papryk, tworząc „czapeczki”.
-2. Wydrążyć papryki z gniazd nasiennych.
-3. Na rozgrzanej patelni podsmażyć mięso wraz z przyprawami (ilości wg uznania), kukurydzą, cebulą pokrojoną w kostkę i czosnkiem przeciśniętym przez praskę.
-4. Dodać passatę pomidorową i zagotować chwilę.
-5. Papryki nadziać mięsem do połowy wysokości, następnie położyć kawałek serka topionego i dołożyć drugą połowę farszu.
-6. Posypać serem w wiórkach i założyć na wierzch „czapeczki”.
-7. Rozgrzać Ninja Cooker przez 5 minut na 200°C na programie Air Crisp.
-8. Ustawić papryki pionowo w koszyczku.
-9. Ustaw Air Crisp na tej samej temperaturze i piecz przez 15 minut.
+1. Odetnij wierzch każdej z papryk, tworząc „czapeczki”.
+2. Wydrąż papryki z gniazd nasiennych.
+3. Na rozgrzanej patelni podsmaż mięso wraz z przyprawami (ilości według uznania), kukurydzą, cebulą pokrojoną w kostkę i czosnkiem przeciśniętym przez praskę.
+4. Dodaj passatę pomidorową, doprowadź do wrzenia i gotuj krótko.
+5. Papryki nadziej mięsem do połowy wysokości, następnie połóż kawałek serka topionego i dołóż drugą połowę farszu.
+6. Posyp serem w wiórkach i załóż na wierzch „czapeczki”.
+7. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 200°C w programie Air Crisp.
+8. Ustaw papryki pionowo w koszyczku.
+9. Ustaw Air Crisp w tej samej temperaturze i piecz przez 15 minut.
 10. Gotowe, smacznego!

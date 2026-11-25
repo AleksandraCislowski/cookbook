@@ -28,9 +28,9 @@ publishedAt: '2026-07-19T19:21:52+02:00'
 
 ## Przygotowanie
 
-1. Ananasa odsączyć z zalewy, przełożyć do kielicha blendera i dobrze zmiksować.
-2. Dodać mleczko kokosowe oraz słodzidło do smaku, zblendować całość.
-3. Przełożyć do foremek do robienia lodów na patyczku i wstawić do zamrażarki na minimum 4h.
+1. Ananasa odsącz z zalewy, przełóż do kielicha blendera i dobrze zmiksuj.
+2. Dodaj mleczko kokosowe oraz słodzidło do smaku, zblenduj całość.
+3. Przełóż do foremek do robienia lodów na patyczku i wstaw do zamrażarki na co najmniej 4 godziny.
 4. Gotowe, smacznego!
 
 ## Notatki

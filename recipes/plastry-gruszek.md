@@ -26,13 +26,13 @@ publishedAt: '2026-09-07T18:01:51+02:00'
 
 ## Przygotowanie
 
-1. Do garnka wlać wodę i wsypać cukier w proporcji 1:1.
-2. Gotować, aż cukier się rozpuści.
-3. Dodać barwnik spożywczy i wymieszać.
-4. Dodać plastry gruszek i gotować na wolnym ogniu przez 10min.
-5. Wyłączyć kuchenkę i pozostawić gruszki w syropie na 2 godziny.
-6. Ułożyć plastry na blasze wyłożonej papierem do pieczenia.
-7. Pozostawić w temperaturze pokojowej na kilka godzin, aż wyschną i staną się sztywne.
+1. Do garnka wlej wodę i wsyp cukier w proporcji 1:1.
+2. Gotuj, aż cukier się rozpuści.
+3. Dodaj barwnik spożywczy i wymieszaj.
+4. Dodaj plastry gruszek i gotuj na wolnym ogniu przez 10 minut.
+5. Wyłącz kuchenkę i pozostaw gruszki w syropie na 2 godziny.
+6. Ułóż plastry na blasze wyłożonej papierem do pieczenia.
+7. Pozostaw w temperaturze pokojowej na kilka godzin, aż wyschną i staną się sztywne.
 8. Gotowe, smacznego!
 
 ## Notatki

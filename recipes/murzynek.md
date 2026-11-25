@@ -30,10 +30,10 @@ publishedAt: '2026-09-06T08:24:13+02:00'
 
 ## Przygotowanie
 
-1. Jajka utrzeć z cukrem.
-2. Dodać resztę składników i zmiksować na gładką masę.
-3. Przelać ciasto do formy.
-4. Piecz 50min w 180°C.
+1. Jajka utrzyj z cukrem.
+2. Dodaj resztę składników i zmiksuj na gładką masę.
+3. Przelej ciasto do formy.
+4. Piecz 50 minut w temperaturze 180°C.
 5. Gotowe, smacznego!
 
 ## Notatki

@@ -45,8 +45,8 @@ publishedAt: '2026-07-01T07:28:08+02:00'
 ## Przygotowanie
 
 1. Marchew zetrzyj na tarce o grubych oczkach. Dodaj jajka, ser i przyprawy, dobrze wymieszaj.
-2. Na blachę do pieczenia wyłóż papier, a następnie masę na wrapa. Rozsmaruj na kształt prostokąta o grubości ok. 3-4mm.
-3. Piecz w 180°C przez 22 minuty.
+2. Na blachę do pieczenia wyłóż papier, a następnie masę na wrapa. Rozsmaruj na kształt prostokąta o grubości ok. 3–4mm.
+3. Piecz 22 minuty w temperaturze 180°C.
 4. W tym czasie pokrój kurczaka w drobną kostkę i usmaż na oliwie wraz z ulubionymi przyprawami.
 5. Sałatę, pomidora i ogórka pokrój drobno.
 6. Jogurt wymieszaj z solą i pieprzem oraz przeciśniętym przez praskę czosnkiem.

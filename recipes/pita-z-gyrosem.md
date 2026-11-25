@@ -45,13 +45,13 @@ publishedAt: '2026-08-03T20:53:35+02:00'
 
 ## Przygotowanie
 
-1. Do miski wsypać drożdże i dolać ciepłą wodę, wymieszać rozczyn. Dodać pozostałe składniki (jeżeli jogurt będzie w temperaturze pokojowej, ciasto szybciej wyrośnie) i wyrobić ciasto.
-2. Odstawić ciasto pod przykryciem, w ciepłe miejsce do wyrośnięcia, na około 20 minut.
-3. W tym czasie pokroić mięso w kostkę i usmażyć na patelni z ulubionymi przyprawami.
-4. Warzywa pokroić na mniejsze kawałki.
-5. Ciasto na pitę podzielić na 4 części, z każdej uformować płaski placek około 1cm grubości.
-6. Placki smażyć na suchej patelni na średnim ogniu, po 3 minuty z każdej strony.
-7. Następnie składać pity: na wierzch nałożyć ulubiony sos, następnie wyłożyć mięso i pozostałe dodatki.
+1. Do miski wsyp drożdże i dolej ciepłą wodę, wymieszaj rozczyn. Dodaj pozostałe składniki (jeżeli jogurt będzie w temperaturze pokojowej, ciasto szybciej wyrośnie) i wyrób ciasto.
+2. Odstaw ciasto pod przykryciem, w ciepłe miejsce do wyrośnięcia, na około 20 minut.
+3. W tym czasie pokrój mięso w kostkę i usmaż na patelni z ulubionymi przyprawami.
+4. Warzywa pokrój na mniejsze kawałki.
+5. Ciasto na pitę podziel na 4 części, z każdej uformuj płaski placek około 1cm grubości.
+6. Placki smaż na suchej patelni na średnim ogniu, po 3 minuty z każdej strony.
+7. Następnie składaj pity: na wierzch nałóż ulubiony sos, następnie wyłóż mięso i pozostałe dodatki.
 8. Gotowe, smacznego!
 
 ## Notatki

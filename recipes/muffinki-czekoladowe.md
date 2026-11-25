@@ -39,11 +39,11 @@ publishedAt: '2026-09-06T07:54:56+02:00'
 
 ## Przygotowanie
 
-1. W osobnych miskach połączyć ze sobą mokre i suche składniki.
-2. Następnie połączyć je ze sobą i wymieszać na gładką masę.
-3. Papilotki wypełniać do połowy.
-4. Dodać wybrane dodatki, np. łyżkę dżemu, i przykryć drugą częścią masy.
-5. Piecz 20min w 170°C.
+1. W osobnych miskach połącz ze sobą mokre i suche składniki.
+2. Następnie połącz je ze sobą i wymieszaj na gładką masę.
+3. Papilotki wypełniaj do połowy.
+4. Dodaj wybrane dodatki, np. łyżkę dżemu, i przykryj drugą częścią masy.
+5. Piecz 20 minut w temperaturze 170°C.
 6. Gotowe, smacznego!
 
 ## Notatki
