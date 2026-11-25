@@ -36,17 +36,17 @@ publishedAt: '2026-09-07T18:01:19+02:00'
 
 ## Przygotowanie
 
-1. Rozgrzać piekarnik do 200°C.
-2. Tortownicę wyłożyć papierem do pieczenia.
-3. Ciastka zblendować na pył, dodać roztopione masło i wymieszać.
+1. Rozgrzej piekarnik do 200°C.
+2. Tortownicę wyłóż papierem do pieczenia.
+3. Ciastka zblenduj na pył, dodaj roztopione masło i wymieszaj.
 4. Masę ciasteczkową wyłóż do tortownicy, ugnieć i piecz 6min. Wystudź.
-5. Podnieść temperaturę piekarnika do 220°C.
-6. Serek, jogurt i cukier utrzeć na gładką masę.
-7. Dodawać po 1 jajku, miksując po każdym dodaniu.
-8. Dodać śmietankę, sól i ekstrakt waniliowy, a następnie zmiksować. Masa będzie płynna.
-9. Wlać masę na podpieczony spód.
+5. Podnieś temperaturę piekarnika do 220°C.
+6. Serek, jogurt i cukier utrzyj na gładką masę.
+7. Dodawaj po 1 jajku, miksując po każdym dodaniu.
+8. Dodaj śmietankę, sól i ekstrakt waniliowy, a następnie zmiksuj. Masa będzie płynna.
+9. Wlej masę na podpieczony spód.
 10. Piecz 30min.
-11. Po wystudzeniu schłodzić w lodówce minimum 8 godzin.
+11. Po wystudzeniu schłodź w lodówce minimum 8 godzin.
 12. Gotowe, smacznego!
 
 ## Notatki

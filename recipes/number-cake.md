@@ -28,15 +28,14 @@ publishedAt: '2026-09-07T18:00:50+02:00'
 
 ## Przygotowanie
 
-1. Mąkę przesiać, dodać migdały i zimne masło, a następnie posiekać całość nożem.
-2. Dodać jajko, cukier puder i sól, po czym szybko zagnieść ciasto.
-3. Owinąć ciasto folią i schłodzić około 60min.
-4. Rozwałkować ciasto, przenieść na blachę, wyciąć kształty i ponownie schładzać około 60min.
-5. Ponakłuwać ciasto widelcem.
-6. Nagrzać piekarnik do 220°C i po włożeniu ciasta natychmiast obniżyć temperaturę do 180°C.
-7. Piecz 13-16min, aż brzegi się zarumienią.
-8. Wystudzić blaty przed przekładaniem kremem.
-9. Gotowe, smacznego!
+1. Mąkę przesiej, dodaj migdały i zimne masło, a następnie posiekaj całość nożem.
+2. Dodaj jajko, cukier puder i sól, po czym szybko zagnieć ciasto.
+3. Owiń ciasto folią i schłodź około 60 minut.
+4. Rozwałkuj ciasto, przenieś na blachę, wytnij kształty i ponownie schładzaj około 60 minut.
+5. Ponakłuwaj ciasto widelcem.
+6. Włóż ciasto do piekarnika o temperaturze 220°C i od razu zmniejsz temperaturę do 180°C. Piecz 13–16 minut w temperaturze 180°C, aż brzegi się zarumienią.
+7. Wystudź blaty przed przekładaniem kremem.
+8. Gotowe, smacznego!
 
 ## Notatki
 
