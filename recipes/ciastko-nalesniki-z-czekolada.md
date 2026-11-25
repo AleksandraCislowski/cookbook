@@ -37,14 +37,14 @@ publishedAt: '2026-07-19T20:03:28+02:00'
 
 ## Przygotowanie
 
-1. Serek wiejski przełożyć do kielicha blendera razem z miodem i cukrem waniliowym, dobrze zblendować na gładką masę.
-2. W osobnej dużej misce utrzeć jajko razem z cukrem.
-3. Do utartego jajka z cukrem dodać rozpuszczone masło i masę z serka wiejskiego, dobrze wszystko razem zmiksować.
-4. Dodać mąkę, sól, proszek do pieczenia oraz sodę oczyszczoną i całość dobrze wymieszać łyżką.
-5. Dodać dropsy czekoladowe i wymieszać.
-6. Na blachę wyłożoną papierem do pieczenia układać kulki z ciasta, w sporej odległości od siebie.
-7. Piecz w 175°C przez 13 minut.
-8. Po upieczeniu posypać wierzch ciastek solą w płatkach.
+1. Serek wiejski przełóż do kielicha blendera razem z miodem i cukrem waniliowym, dobrze zblenduj na gładką masę.
+2. W osobnej dużej misce utrzyj jajko razem z cukrem.
+3. Do utartego jajka z cukrem dodaj rozpuszczone masło i masę z serka wiejskiego, dobrze wszystko razem zmiksuj.
+4. Dodaj mąkę, sól, proszek do pieczenia oraz sodę oczyszczoną i całość dobrze wymieszaj łyżką.
+5. Dodaj dropsy czekoladowe i wymieszaj.
+6. Na blachę wyłożoną papierem do pieczenia układaj kulki z ciasta, w sporej odległości od siebie.
+7. Piecz 13 minut w temperaturze 175°C.
+8. Po upieczeniu posyp wierzch ciastek solą w płatkach.
 9. Gotowe, smacznego!
 
 ## Notatki

@@ -36,14 +36,14 @@ publishedAt: '2026-09-06T08:23:55+02:00'
 
 ## Przygotowanie
 
-1. Masło i masło orzechowe utrzeć z cukrem.
-2. Stopniowo dodawać jajka i mleko.
-3. Dodać suche składniki i wymieszać.
-4. Wstawić masę do lodówki, żeby była łatwiejsza do formowania na około pół godziny.
-5. Cukier wymieszać w misce z orzeszkami ziemnymi.
-6. Z ciasta formować kulki i obtaczać je w posypce.
-7. Ułożyć kulki na blasze i lekko spłaszczyć.
-8. Piecz 10min w 200°C, aż brzegi zaczną się rumienić.
+1. Masło i masło orzechowe utrzyj z cukrem.
+2. Stopniowo dodawaj jajka i mleko.
+3. Dodaj suche składniki i wymieszaj.
+4. Wstaw masę do lodówki na około 30 minut, żeby łatwiej było formować ciasteczka.
+5. Cukier wymieszaj w misce z orzeszkami ziemnymi.
+6. Z ciasta formuj kulki i obtaczaj je w posypce.
+7. Ułóż kulki na blasze i lekko spłaszcz.
+8. Piecz 10 minut w temperaturze 200°C, aż brzegi zaczną się rumienić.
 9. Gotowe, smacznego!
 
 ## Notatki

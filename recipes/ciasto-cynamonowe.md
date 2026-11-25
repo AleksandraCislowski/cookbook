@@ -30,9 +30,9 @@ publishedAt: '2026-08-14T08:14:26+02:00'
 
 ## Przygotowanie
 
-1. Olej, cukier i jajka zmiksować na gładką masę.
-2. Dodać resztę składników i zmiksować do uzyskania gładkiego ciasta.
-3. Piecz 45min w 180°C.
+1. Olej, cukier i jajka zmiksuj na gładką masę.
+2. Dodaj resztę składników i zmiksuj do uzyskania gładkiego ciasta.
+3. Piecz 45 minut w temperaturze 180°C.
 4. Gotowe, smacznego!
 
 ## Notatki

@@ -42,7 +42,7 @@ publishedAt: '2026-09-12T08:06:06+02:00'
 4. Dodaj startą marchewkę i jabłko. Wymieszaj tylko do połączenia.
 5. Przełóż masę do niewielkiej foremki wyłożonej papierem do pieczenia. Piecz 30 minut w temperaturze 180°C.
 6. Wyjmij, kiedy środek jest już ścięty, ale nadal lekko wilgotny.
-7. Po ostudzeniu można polukrować.
+7. Po wystudzeniu możesz polukrować ciasto.
 8. Gotowe, smacznego!
 
 ## Notatki

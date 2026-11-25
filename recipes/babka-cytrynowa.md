@@ -30,12 +30,12 @@ publishedAt: '2026-09-09T22:14:12+02:00'
 
 ## Przygotowanie
 
-1. Jajka utrzeć z cukrem na jasną, puszystą masę.
-2. Dodać mąkę tortową, mąkę ziemniaczaną, olej, skórkę z cytryny, proszek do pieczenia i aromat cytrynowy.
-3. Zmiksować krótko, tylko do połączenia składników.
-4. Przelać ciasto do natłuszczonej formy.
-5. Piecz ok. 45min w 175°C, do suchego patyczka.
-6. Ostudzić przed krojeniem.
+1. Jajka utrzyj z cukrem na jasną, puszystą masę.
+2. Dodaj mąkę tortową, mąkę ziemniaczaną, olej, skórkę z cytryny, proszek do pieczenia i aromat cytrynowy.
+3. Zmiksuj krótko, tylko do połączenia składników.
+4. Przelej ciasto do natłuszczonej formy.
+5. Piecz około 45 minut w temperaturze 175°C, do suchego patyczka.
+6. Ostudź przed krojeniem.
 7. Gotowe, smacznego!
 
 ## Notatki

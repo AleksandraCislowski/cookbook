@@ -35,10 +35,10 @@ publishedAt: '2026-08-04T20:52:34+02:00'
 
 ## Przygotowanie
 
-1. Masło utrzeć z cukrem i solą, następnie kontynuować ucieranie, dodając kolejno po jednym jajku.
-2. Dodać pozostałe składniki i ucierać, aż powstanie jednolita masa.
-3. Następnie zetrzeć czekoladę na tarce, a gruszki pokroić w kostkę, całość dodać do masy i wymieszać.
-4. Piecz 60min w 180°C.
+1. Masło utrzyj z cukrem i solą, następnie kontynuuj ucieranie, dodając kolejno po jednym jajku.
+2. Dodaj pozostałe składniki i ucieraj, aż powstanie jednolita masa.
+3. Następnie zetrzyj czekoladę na tarce, a gruszki pokrój w kostkę, całość dodaj do masy i wymieszaj.
+4. Piecz 60 minut w temperaturze 180°C.
 5. Gotowe, smacznego!
 
 ## Notatki

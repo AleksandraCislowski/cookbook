@@ -54,5 +54,5 @@ publishedAt: '2026-10-19T16:03:02+02:00'
 6. Każdą część rozwałkuj na cienki, okrągły placek, w razie potrzeby podsypując odrobiną mąki. Przełóż placki na przygotowaną blachę.
 7. Połowę każdego placka posmaruj połową keczupu, pozostawiając suche brzegi. Nałóż po połowie farszu.
 8. Złóż każdy placek na pół. Dokładnie zlep brzegi palcami, a następnie dociśnij widelcem.
-9. Posmaruj wierzch calzone cienką warstwą pozostałej oliwy. Piecz około 10 minut w 250°C, aż ciasto się zarumieni.
+9. Posmaruj wierzch calzone cienką warstwą pozostałej oliwy. Piecz około 10 minut w temperaturze 250°C, aż ciasto się zarumieni.
 10. Gotowe, smacznego!

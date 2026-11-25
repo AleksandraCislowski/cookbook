@@ -28,12 +28,12 @@ publishedAt: '2026-06-23T07:47:30+02:00'
 
 ## Przygotowanie
 
-1. Jarmuż porwać na mniejsze części, usuwając twarde łodyżki.
-2. Skropić oliwą i posypać solą, dokładnie przemieszać.
-3. Rozgrzać Ninja Cooker przez 5 minut na 180°C na programie Air Crisp.
-4. Przełożyć jarmuż do koszyczka (maksymalnie połowę objętości koszyczka na porcję).
-5. Ustaw Air Crisp na tej samej temperaturze i piecz przez 5 minut.
-6. W połowie programu otworzyć i przemieszać jarmuż.
+1. Jarmuż porwij na mniejsze części, usuwając twarde łodyżki.
+2. Skrop oliwą i posyp solą, dokładnie przemieszaj.
+3. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 180°C w programie Air Crisp.
+4. Przełóż jarmuż do koszyczka (maksymalnie połowę objętości koszyczka na porcję).
+5. Ustaw Air Crisp w tej samej temperaturze i piecz przez 5 minut.
+6. W połowie programu otwórz i przemieszaj jarmuż.
 7. Gotowe, smacznego!
 
 ## Notatki

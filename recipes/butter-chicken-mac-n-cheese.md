@@ -46,7 +46,7 @@ publishedAt: '2026-10-19T16:05:46+02:00'
 
 1. Do misy wolnowaru dodaj kurczaka pokrojonego w kostkę, posiekane cebule, masło, keczup, pomidory z puszki i miód.
 2. Dodaj sproszkowany imbir, czosnek granulowany, paprykę słodką, curry, garam masala, sól i pieprz. Dokładnie wymieszaj.
-3. Wstaw do Ninja Cooker na program Slow Cook Low (3h). Po tym czasie sprawdź, czy kurczak jest gotowy i miękki; w razie potrzeby wydłuż gotowanie.
+3. Wstaw do Ninja Cooker na program Slow Cook Low (3 godziny). Po tym czasie sprawdź, czy kurczak jest gotowy i miękki; w razie potrzeby wydłuż gotowanie.
 4. Pod koniec gotowania kurczaka ugotuj makaron muszelki al dente zgodnie z instrukcją na opakowaniu i odcedź.
 5. Do gorącego sosu z kurczakiem dodaj kremowy serek i ser w wiórkach. Mieszaj, aż sery się roztopią i sos będzie kremowy.
 6. Dodaj ugotowany makaron i dokładnie wymieszaj, żeby sos pokrył wszystkie muszelki.

@@ -35,9 +35,9 @@ publishedAt: '2026-08-05T17:01:44+02:00'
 
 ## Przygotowanie
 
-1. Z podanych składników zagnieść ciasto, następnie lepić kulki wielkości orzecha włoskiego.
-2. Każdą kulkę spłaszczyć i obtoczyć w posypce z cukru i cynamonu.
-3. Piecz 20min w 200°C.
+1. Z podanych składników zagnieć ciasto, następnie lep kulki wielkości orzecha włoskiego.
+2. Każdą kulkę spłaszcz i obtocz w posypce z cukru i cynamonu.
+3. Piecz 20 minut w temperaturze 200°C.
 4. Gotowe, smacznego!
 
 ## Notatki

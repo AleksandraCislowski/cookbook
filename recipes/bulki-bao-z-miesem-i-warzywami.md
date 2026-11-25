@@ -40,13 +40,13 @@ publishedAt: '2026-07-27T06:45:23+02:00'
 
 ## Przygotowanie
 
-1. Mięso podsmażyć na patelni razem z pastą gochujang i sosem sojowym.
-2. Dodać poszatkowanego pak choi, doprawić solą i pieprzem do smaku, następnie podsmażać jeszcze chwilę.
-3. Marchewkę pokroić w cienkie plastry.
-4. Kapustę poszatkować drobno, dodać do niej ocet ryżowy i wymieszać.
-5. Bułeczki bao przygotować wg instrukcji na opakowaniu.
-6. Do każdej bułeczki nakładać na dno sos sweet chilli majo, następnie mięso z pak choi. Na górę położyć marchewkę oraz kapustę.
-7. Przed podaniem skropić sokiem z limonki.
+1. Mięso podsmaż na patelni razem z pastą gochujang i sosem sojowym.
+2. Dodaj poszatkowanego pak choi, dopraw solą i pieprzem do smaku, następnie podsmażaj jeszcze chwilę.
+3. Marchewkę pokrój w cienkie plastry.
+4. Kapustę poszatkuj drobno, dodaj do niej ocet ryżowy i wymieszaj.
+5. Bułeczki bao przygotuj według instrukcji na opakowaniu.
+6. Do każdej bułeczki nakładaj na dno sos sweet chilli majo, następnie mięso z pak choi. Na górę połóż marchewkę oraz kapustę.
+7. Przed podaniem skrop sokiem z limonki.
 8. Gotowe, smacznego!
 
 ## Notatki

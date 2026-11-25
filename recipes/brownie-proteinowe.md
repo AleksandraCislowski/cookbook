@@ -65,7 +65,7 @@ publishedAt: '2026-10-10T22:43:27+02:00'
 6. Podziel masę brownie równo między foremki.
 7. Na wierzch wyłóż porcje ciasta ciasteczkowego i delikatnie je rozprowadź.
 8. Posyp groszkami czekoladowymi.
-9. Piecz około 30 minut w 180°C, aż brzegi będą ścięte, a środek zostanie lekko miękki.
+9. Piecz około 30 minut w temperaturze 180°C, aż brzegi będą ścięte, a środek pozostanie lekko miękki.
 10. Wymieszaj jogurt grecki, masło orzechowe w proszku i odżywkę białkową. Dodawaj wodę po odrobinie, aż powstanie gęsta, lejąca polewa.
 11. Odstaw brownie do przestudzenia na minimum 30 minut, a następnie polej przygotowaną polewą.
 12. Gotowe, smacznego!

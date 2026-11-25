@@ -33,13 +33,13 @@ publishedAt: '2026-07-27T06:45:06+02:00'
 
 ## Przygotowanie
 
-1. Pomidora pokroić w drobną kostkę i przełożyć do miski. Doprawić solą i pieprzem według uznania.
-2. Bazylię drobno poszatkować, dodać do miski.
-3. Dodać pozostałe składniki i zagnieść ciasto.
-4. Ciasto podzielić na 2 części i uformować z nich małe, lekko spłaszczone bułki.
-5. Rozgrzać Ninja Cooker przez 5 minut na 180°C na programie Air Crisp.
-6. Ułożyć bułki na kratce, na papierze do pieczenia.
-7. Ustaw Air Crisp na tej samej temperaturze i piecz przez 20 minut.
+1. Pomidora pokrój w drobną kostkę i przełóż do miski. Dopraw solą i pieprzem według uznania.
+2. Bazylię drobno poszatkuj, dodaj do miski.
+3. Dodaj pozostałe składniki i zagnieć ciasto.
+4. Ciasto podziel na 2 części i uformuj z nich małe, lekko spłaszczone bułki.
+5. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 180°C w programie Air Crisp.
+6. Ułóż bułki na kratce, na papierze do pieczenia.
+7. Ustaw Air Crisp w tej samej temperaturze i piecz przez 20 minut.
 8. Gotowe, smacznego!
 
 ## Notatki
