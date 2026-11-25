@@ -36,10 +36,10 @@ publishedAt: '2026-07-19T19:23:29+02:00'
 
 ## Przygotowanie
 
-1. Do naczynia żaroodpornego wbić jajka, następnie dodać serek wiejski, pokruszony ser feta i dokładnie wymieszać.
-2. Do masy dodać pokrojone pomidorki koktajlowe, cebulę pokrojoną w kostkę, czosnek przeciśnięty przez praskę i szpinak. Doprawić solą i pieprzem, wymieszać całość.
-3. Łososia podzielić na porcje, przyprawić solą i pieprzem cytrynowym, ułożyć na wierzchu masy w naczyniu żaroodpornym.
-4. Cytrynę obrać ze skórki, pokroić na plastry i ułożyć na rybie.
-5. Piecz w 180°C przez 50 minut pod przykryciem. Ostatnie 10 minut zapiekaj bez przykrycia.
-6. Przed podaniem skropić dodatkowo sokiem z cytryny.
+1. Do naczynia żaroodpornego wbij jajka, następnie dodaj serek wiejski, pokruszony ser feta i dokładnie wymieszaj.
+2. Do masy dodaj pokrojone pomidorki koktajlowe, cebulę pokrojoną w kostkę, czosnek przeciśnięty przez praskę i szpinak. Dopraw solą i pieprzem, wymieszaj całość.
+3. Łososia podziel na porcje, przypraw solą i pieprzem cytrynowym, ułóż na wierzchu masy w naczyniu żaroodpornym.
+4. Cytrynę obierz ze skórki, pokrój na plastry i ułóż na rybie.
+5. Piecz 60 minut w temperaturze 180°C. Przez pierwsze 50 minut piecz pod przykryciem, a na ostatnie 10 minut zdejmij pokrywę.
+6. Przed podaniem skrop dodatkowo sokiem z cytryny.
 7. Gotowe, smacznego!

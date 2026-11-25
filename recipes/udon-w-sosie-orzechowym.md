@@ -30,7 +30,7 @@ publishedAt: '2026-08-03T20:54:07+02:00'
 ## Przygotowanie
 
 1. Makaron ugotuj zgodnie z instrukcją na opakowaniu.
-2. Masło orzechowe rozpuść na patelni w 3-4 łyżkach gorącej wody. Dodaj olej sezamowy, sos sojowy i ocet ryżowy i zagotuj wszystko, dokładnie mieszając, aż powstanie jednolity sos. Jeżeli sos jest za gęsty, dodaj więcej gorącej wody.
+2. Masło orzechowe rozpuść na patelni w 3–4 łyżkach gorącej wody. Dodaj olej sezamowy, sos sojowy i ocet ryżowy i zagotuj wszystko, dokładnie mieszając, aż powstanie jednolity sos. Jeżeli sos jest za gęsty, dodaj więcej gorącej wody.
 3. Przełóż makaron do sosu i dokładnie wymieszaj, posyp sezamem.
 4. Gotowe, smacznego!
 

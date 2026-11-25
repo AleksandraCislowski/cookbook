@@ -31,8 +31,8 @@ publishedAt: '2026-07-13T07:04:17+02:00'
 
 ## Przygotowanie
 
-1. Warzywa pokroić drobno, dodać do miski razem z twarogiem i jogurtem.
-2. Doprawić solą i pieprzem i dobrze wymieszać.
+1. Warzywa pokrój drobno, dodaj do miski razem z twarogiem i jogurtem.
+2. Dopraw solą i pieprzem i dobrze wymieszaj.
 3. Gotowe, smacznego!
 
 ## Notatki

@@ -38,12 +38,12 @@ publishedAt: '2026-09-06T09:05:59+02:00'
 
 ## Przygotowanie
 
-1. Mąkę, mleko, olej i jajka połączyć na gładkie ciasto naleśnikowe.
-2. Doprawić ciasto solą i pieprzem.
-3. Szynkę i paprykę pokroić na mniejsze kawałki.
-4. Do ciasta dodać szpinak, szynkę, kukurydzę, paprykę i tarty żółty ser. Całość wymieszać.
-5. Blachę wyłożyć papierem do pieczenia albo lekko natłuścić.
-6. Wylać masę na blachę i równomiernie rozprowadzić dodatki.
+1. Mąkę, mleko, olej i jajka połącz na gładkie ciasto naleśnikowe.
+2. Dopraw ciasto solą i pieprzem.
+3. Szynkę i paprykę pokrój na mniejsze kawałki.
+4. Do ciasta dodaj szpinak, szynkę, kukurydzę, paprykę i tarty żółty ser. Całość wymieszaj.
+5. Blachę wyłóż papierem do pieczenia albo lekko natłuść.
+6. Wylej masę na blachę i równomiernie rozprowadź dodatki.
 7. Piecz 30 minut w temperaturze 200°C, aż naleśnik się zetnie i lekko zarumieni.
-8. Gotowy naleśnik pokroić na części.
+8. Gotowy naleśnik pokrój na części.
 9. Gotowe, smacznego!

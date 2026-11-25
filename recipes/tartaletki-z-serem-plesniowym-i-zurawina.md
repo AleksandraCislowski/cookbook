@@ -35,7 +35,7 @@ publishedAt: '2026-11-14T07:32:11+01:00'
 1. Rozwiń oba ciasta francuskie i wytnij łącznie 30 kółek o średnicy 7cm, po 15 z każdego ciasta. Odłóż 10 pełnych kółek na spody. W pozostałych 20 wytnij mniejsze środki, żeby powstały obręcze.
 2. Łącznie 10 spodów ułóż na blasze wyłożonej papierem do pieczenia. Na każdym połóż kolejno dwie obręcze, jedną na drugiej, delikatnie dociskając warstwy.
 3. Środki tartaletek nakłuj widelcem.
-4. Piecz 20 minut w temperaturze 200°C. Po upieczeniu delikatnie wciśnij wyrośnięte środki do środka tartaletek, robiąc miejsce na nadzienie. Odstaw do całkowitego wystudzenia.
+4. Piecz 20 minut w temperaturze 200°C. Po upieczeniu delikatnie dociśnij wyrośnięte środki tartaletek, żeby zrobić miejsce na nadzienie. Odstaw do całkowitego wystudzenia.
 5. Brie pokrój razem ze skórką i przełóż do blendera. Zblenduj, stopniowo dodając 4 łyżki gorącej wody, aż powstanie jednolity krem.
 6. Tartaletki napełnij kremem serowym. Na wierzchu ułóż małe kleksy konfitury żurawinowej, po malinie i borówce oraz kilka cienkich krążków dymki.
 7. Gotowe, smacznego!

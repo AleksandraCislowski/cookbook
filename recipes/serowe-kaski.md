@@ -23,9 +23,9 @@ publishedAt: '2026-06-23T06:40:25+02:00'
 
 ## Przygotowanie
 
-1. Rozgrzej Ninja Cooker przez 5 minut na 200°C na programie Air Crisp.
+1. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 200°C w programie Air Crisp.
 2. Zamrożone serki wsyp do koszyczka.
-3. Ustaw Air Crisp na tej samej temperaturze i piecz przez 7 minut.
+3. Ustaw Air Crisp w tej samej temperaturze i piecz przez 7 minut.
 4. Gotowe, smacznego!
 
 ## Notatki

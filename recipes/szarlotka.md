@@ -36,11 +36,11 @@ publishedAt: '2026-09-06T07:41:34+02:00'
 
 ## Przygotowanie
 
-1. Z podanych składników zagnieść ciasto, używając 1 całego jajka i 3 żółtek.
-2. Podzielić ciasto w proporcji 2:1. Większą częścią wyłożyć spód tortownicy.
-3. Jabłka pokroić w kostkę i podsmażyć na patelni z rodzynkami oraz cynamonem.
-4. Z pozostałych 3 białek ubić sztywną pianę.
-5. Wyłożyć jabłka na spód z ciasta, a na wierzchu rozprowadzić pianę z białek.
-6. Przykryć pozostałym ciastem.
-7. Piecz 60min w 175°C.
+1. Z podanych składników zagnieć ciasto, używając 1 całego jajka i 3 żółtek.
+2. Podziel ciasto w proporcji 2:1. Większą częścią wyłóż spód tortownicy.
+3. Jabłka pokrój w kostkę i podsmaż na patelni z rodzynkami oraz cynamonem.
+4. Z pozostałych 3 białek ubij sztywną pianę.
+5. Wyłóż jabłka na spód z ciasta, a na wierzchu rozprowadź pianę z białek.
+6. Przykryj pozostałym ciastem.
+7. Piecz 60 minut w temperaturze 175°C.
 8. Gotowe, smacznego!

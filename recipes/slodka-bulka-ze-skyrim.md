@@ -28,11 +28,11 @@ publishedAt: "2026-09-07T18:01:42+02:00"
 
 ## Przygotowanie
 
-1. Masło zmiksować z cukrem na gładką, puszystą masę.
-2. Powoli dodawać jajka, cały czas miksując.
-3. Dodać mleko, mąkę i sól, a następnie dobrze zmiksować.
-4. Przełożyć masę do foremek wysmarowanych masłem.
-5. Piecz 20min w 180°C.
+1. Masło zmiksuj z cukrem na gładką, puszystą masę.
+2. Powoli dodawaj jajka, cały czas miksując.
+3. Dodaj mleko, mąkę i sól, a następnie dobrze zmiksuj.
+4. Przełóż masę do foremek wysmarowanych masłem.
+5. Piecz 20 minut w temperaturze 180°C.
 6. Gotowe, smacznego!
 
 ## Notatki

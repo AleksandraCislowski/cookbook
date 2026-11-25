@@ -36,13 +36,13 @@ publishedAt: '2026-09-06T07:54:37+02:00'
 
 ## Przygotowanie
 
-1. Ciasteczka Oreo razem z nadzieniem rozkruszyć w blenderze albo połamać.
-2. Dodać roztopione masło, wymieszać, wyłożyć na blaszkę i ugnieść.
-3. Śmietankę podgrzać.
-4. Dodać pokruszone czekolady i mieszać, aż powstanie jednolita masa.
-5. Wylać masę na spód.
-6. Udekorować owocami.
-7. Wstawić do lodówki na minimum 4 godziny.
+1. Ciasteczka Oreo razem z nadzieniem rozkrusz w blenderze albo połam.
+2. Dodaj roztopione masło, wymieszaj, wyłóż na blaszkę i ugnieć.
+3. Śmietankę podgrzej.
+4. Dodaj pokruszone czekolady i mieszaj, aż powstanie jednolita masa.
+5. Wylej masę na spód.
+6. Udekoruj owocami.
+7. Wstaw do lodówki na minimum 4 godziny.
 8. Gotowe, smacznego!
 
 ## Notatki

@@ -38,9 +38,9 @@ publishedAt: '2026-08-14T08:14:33+02:00'
 
 ## Przygotowanie
 
-1. Z podanych składników zagnieść ciasto.
-2. Jabłka pokroić w kostkę i wymieszać z cukrem waniliowym i bakaliami. Doprawić cynamonem według uznania.
-3. Rozwałkować ciasto na około 1cm grubości, następnie wyłożyć farsz z owoców i zawinąć w roladę.
+1. Z podanych składników zagnieć ciasto.
+2. Jabłka pokrój w kostkę i wymieszaj z cukrem waniliowym i bakaliami. Dopraw cynamonem według uznania.
+3. Rozwałkuj ciasto na około 1cm grubości, następnie wyłóż farsz z owoców i zawiń w roladę.
 4. Piecz 30 minut w temperaturze 170°C.
 5. Gotowe, smacznego!
 

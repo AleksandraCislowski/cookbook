@@ -46,12 +46,12 @@ publishedAt: '2026-08-05T17:01:31+02:00'
 
 ## Przygotowanie
 
-1. Z podanych składników zagnieść ciasto i podzielić na 3 części.
-2. Blachy wyłożyć papierem do pieczenia i wylepić 3 osobne placki.
-3. Na jeden z placków wyłożyć polewę orzechową: roztopić masło, dodać cukier, miód i wymieszać orzechy.
+1. Z podanych składników zagnieć ciasto i podziel na 3 części.
+2. Blachy wyłóż papierem do pieczenia i wylep 3 osobne placki.
+3. Na jeden z placków wyłóż polewę orzechową: roztop masło, dodaj cukier, miód i wymieszaj orzechy.
 4. Piecz 20 minut w temperaturze 180°C, każdy placek osobno.
-5. Budyń przygotować według przepisu na opakowaniu, używając o 1/3 mleka mniej.
-6. Placki przełożyć najpierw budyniem, potem krówką, układając na wierzchu placek z orzechami.
+5. Budyń przygotuj według przepisu na opakowaniu, używając o 1/3 mleka mniej.
+6. Placki przełóż najpierw budyniem, potem krówką, układając na wierzchu placek z orzechami.
 7. Gotowe, smacznego!
 
 ## Notatki

@@ -38,11 +38,11 @@ publishedAt: '2026-08-30T19:49:33+02:00'
 
 ## Przygotowanie
 
-1. Do naczynia Ninja Cooker wsypać ryż, sól i zalać wodą.
-2. Nastawić na program Pressure, z zamkniętym odpowietrznikiem, na 3 minuty. Następnie odczekać jeszcze 10 minut, a potem wypuścić pozostałą parę.
-3. Do ryżu dodać cukier i ocet ryżowy, dobrze wymieszać.
-4. Na blaszkę do pieczenia wyłożyć folię spożywczą i układać kolejno warstwy sushi: łososia, awokado pokrojone w plastry, ogórka pokrojonego w cienkie paski, ryż, serek Philadelphia oraz arkusz nori.
-5. Następnie całość odwrócić do góry nogami, zdjąć folię i pokroić na mniejsze kawałki. Posypać sezamem.
+1. Wsyp ryż i sól do naczynia Ninja Cooker, a następnie wlej wodę.
+2. Ustaw program Pressure na 3 minuty i zamknij odpowietrznik. Po zakończeniu programu odczekaj 10 minut i wypuść pozostałą parę.
+3. Do ryżu dodaj cukier i ocet ryżowy, dobrze wymieszaj.
+4. Na blaszkę do pieczenia wyłóż folię spożywczą i układaj kolejno warstwy sushi: łososia, awokado pokrojone w plastry, ogórka pokrojonego w cienkie paski, ryż, serek Philadelphia oraz arkusz nori.
+5. Następnie całość odwróć do góry nogami, zdejmij folię i pokrój na mniejsze kawałki. Posyp sezamem.
 6. Gotowe, smacznego!
 
 ## Notatki

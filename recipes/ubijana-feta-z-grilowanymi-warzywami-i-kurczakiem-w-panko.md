@@ -53,6 +53,6 @@ publishedAt: '2026-07-13T07:10:53+02:00'
 3. Dodaj oliwę, sok z cytryny, czosnek przeciśnięty przez praskę oraz pieprz i dokładnie wymieszaj.
 4. Schab pokrój na cienkie kotlety, rozbij i dopraw do smaku.
 5. Każdy kotlet obtocz w bułce tartej, jajku oraz panko.
-6. Smaż na oliwie po 2-3 minuty z każdej strony, aż panierka będzie złocista, a mięso usmażone w środku.
+6. Smaż na oliwie po 2–3 minuty z każdej strony, aż panierka będzie złocista, a mięso usmażone w środku.
 7. Na talerz wyłóż ubijaną fetę, pieczone warzywa oraz usmażony kotlet.
 8. Gotowe, smacznego!

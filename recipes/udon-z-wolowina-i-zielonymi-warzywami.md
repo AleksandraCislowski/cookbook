@@ -38,7 +38,7 @@ publishedAt: '2026-06-21T20:51:00+02:00'
 1. Mięso pokrój w drobną kostkę. Przełóż do miski.
 2. Dodaj wszystkie składniki marynaty do mięsa (czosnek przeciśnij przez praskę), zostaw na minimum 30 minut pod przykryciem w temperaturze pokojowej.
 3. Warzywa podgotuj kilka minut w osolonej wodzie.
-4. Makaron ugotuj wg instrukcji na opakowaniu.
+4. Makaron ugotuj według instrukcji na opakowaniu.
 5. Rozgrzej patelnię i wlej na nią mięso wraz z marynatą.
 6. Podsmaż i poczekaj, aż sos się zredukuje.
 7. Dodaj warzywa i makaron. Całość wymieszaj.

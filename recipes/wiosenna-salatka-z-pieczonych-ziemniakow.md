@@ -43,7 +43,7 @@ publishedAt: '2026-07-19T19:20:43+02:00'
 ## Przygotowanie
 
 1. Ziemniaki pokrój na mniejsze części, ugotuj w osolonej wodzie do miękkości (około 15 minut).
-2. Ugotowane ziemniaki rozłóż na blaszce wyłożonej papierem do pieczenia, posyp tymiankiem i rozmarynem, następnie piecz około 60 minut w 200°C.
+2. Ugotowane ziemniaki rozłóż na blaszce wyłożonej papierem do pieczenia, posyp tymiankiem i rozmarynem, następnie piecz około 60 minut w temperaturze 200°C.
 3. Groszek przełóż na sitko, przelej wrzątkiem, a następnie zimną wodą, aby nie stracił koloru.
 4. Rzodkiewkę pokrój w małe plasterki, ogórka w półplasterki i całość przełóż do miski.
 5. Dodaj groszek i upieczone oraz przestudzone ziemniaki.

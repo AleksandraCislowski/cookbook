@@ -39,7 +39,7 @@ publishedAt: '2026-08-03T20:53:48+02:00'
 2. Na ziemniaki wyłóż umyte i pokrojone na średnie kawałki kurki.
 3. Na wierzchu kurek ułóż cebulę pokrojoną w piórka.
 4. W osobnej misce wymieszaj śmietanę, jajka oraz ser w wiórkach. Dopraw do smaku.
-5. Wylej masę na wierzch tarty i piecz przez 50 minut w 200°C.
+5. Wylej masę na wierzch tarty i piecz 50 minut w temperaturze 200°C.
 6. Gotowe, smacznego!
 
 ## Notatki

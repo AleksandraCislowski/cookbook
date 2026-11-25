@@ -48,7 +48,7 @@ publishedAt: '2026-10-19T16:06:18+02:00'
 1. Blachę wyłóż papierem do pieczenia.
 2. Zblenduj serek wiejski z jajkami przeznaczonymi na ciasto, mąką, solą i pieprzem do smaku na gładką masę.
 3. Papryki oczyść z gniazd nasiennych, pokrój w kostkę i wymieszaj ze zblendowaną masą. Rozprowadź masę cienko na przygotowanej blasze, formując prostokąt.
-4. Piecz 30 minut w 180°C, aż placek się zetnie i lekko zarumieni. Nie przesuszaj go, żeby dał się zawinąć.
+4. Piecz 30 minut w temperaturze 180°C, aż placek się zetnie i lekko zarumieni. Nie przesuszaj go, żeby dał się zawinąć.
 5. W czasie pieczenia pokrój boczek i podsmaż na patelni na chrupko. Zdejmij go z patelni, pozostawiając odrobinę wytopionego tłuszczu.
 6. Z jajek przeznaczonych na nadzienie przygotuj na patelni kremową jajecznicę. Dopraw solą i pieprzem, zdejmij z ognia, gdy jest jeszcze delikatnie kremowa.
 7. Awokado obierz, usuń pestkę i pokrój miąższ w plasterki. Wymieszaj jogurt grecki z musztardą, dopraw solą, pieprzem i czosnkiem granulowanym do smaku.

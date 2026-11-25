@@ -45,15 +45,15 @@ publishedAt: '2026-07-01T07:28:18+02:00'
 
 ## Przygotowanie
 
-1. Do naczynia Ninja Cooker wsypać ryż, sól i zalać wodą.
-2. Nastawić na program Pressure, z zamkniętym odpowietrznikiem, na 3 minuty. Następnie odczekać jeszcze 10 minut, a potem wypuścić pozostałą parę.
-3. Do ryżu dodać cukier i ocet ryżowy, dobrze wymieszać.
-4. Surowego łososia pokroić w kostkę. Dodać do niego sos sojowy, olej sezamowy oraz miód i dokładnie wymieszać.
-5. Foremkę na babeczki wyłożyć arkuszami nori (można lekko naciąć w rogach, aby lepiej dopasować je do kształtu foremek). Nakładać do środka porcje ryżu, lekko docisnąć.
-6. Na wierzchu ryżu ułożyć surowego łososia.
-7. Piecz w 220°C przez 7 minut.
-8. W tym czasie pokroić pozostałe dodatki.
-9. Po wyjęciu z piekarnika przełożyć na talerz, na wierzchu łososia ułożyć ogórka i awokado. Posypać sezamem, polać ulubionymi sosami.
+1. Wsyp ryż i sól do naczynia Ninja Cooker, a następnie wlej wodę.
+2. Ustaw program Pressure na 3 minuty i zamknij odpowietrznik. Po zakończeniu programu odczekaj 10 minut i wypuść pozostałą parę.
+3. Do ryżu dodaj cukier i ocet ryżowy, dobrze wymieszaj.
+4. Surowego łososia pokrój w kostkę. Dodaj do niego sos sojowy, olej sezamowy oraz miód i dokładnie wymieszaj.
+5. Wyłóż zagłębienia formy arkuszami nori. Jeśli trzeba, natnij nori w rogach, żeby lepiej pasowało. Nałóż porcje ryżu i lekko je dociśnij.
+6. Na wierzchu ryżu ułóż surowego łososia.
+7. Piecz 7 minut w temperaturze 220°C.
+8. W tym czasie pokrój pozostałe dodatki.
+9. Po upieczeniu przełóż babeczki na talerz. Na łososiu ułóż ogórka i awokado, posyp sezamem i polej ulubionymi sosami.
 10. Gotowe, smacznego!
 
 ## Notatki

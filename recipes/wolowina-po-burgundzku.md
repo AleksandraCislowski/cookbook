@@ -55,7 +55,7 @@ publishedAt: '2026-10-06T21:09:32+02:00'
 7. Na patelnię wlej bulion, wymieszaj z przypieczonymi resztkami z dna i gotuj przez minutę.
 8. Przelej zawartość patelni do wolnowaru.
 9. Dodaj koncentrat pomidorowy, czerwone wino, sos sojowy, tymianek i liście laurowe.
-10. Wymieszaj całość i wstaw do Ninja Cooker na program Slow Cook Low (8h).
+10. Wymieszaj całość i wstaw do Ninja Cooker na program Slow Cook Low (8 godzin).
 11. Po gotowaniu przełóż mięso, boczek, warzywa i sos do garnka.
 12. Gotuj bez przykrycia, aż sos lekko odparuje i stanie się bardziej intensywny.
 13. Wymieszaj mąkę z wodą na gładką zawiesinę.

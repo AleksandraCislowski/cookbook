@@ -39,7 +39,7 @@ publishedAt: '2026-07-01T07:28:49+02:00'
 3. Szynkę złóż w mniejsze kawałki, poukładaj pomiędzy serem i owocami.
 4. Pistacje posiekaj drobno, posyp wierzch dania.
 5. Składniki na sos wymieszaj, następnie polej nimi całość dania.
-6. Piecz w 180°C przez 30 minut bez przykrycia.
+6. Piecz 30 minut w temperaturze 180°C bez przykrycia.
 7. Podawaj jako smarowidło na ulubionym pieczywie.
 8. Gotowe, smacznego!
 

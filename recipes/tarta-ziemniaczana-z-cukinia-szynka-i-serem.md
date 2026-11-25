@@ -37,5 +37,5 @@ publishedAt: '2026-09-01T07:16:20+02:00'
 2. Cukinię pokrój wzdłuż na cienkie plastry. Na każdym plastrze ułóż kawałki szynki i sera, a potem zwiń w rulony.
 3. Tak przygotowane rulony ułóż ciasno na spodzie z ziemniaków.
 4. W osobnej misce roztrzep jajka ze śmietaną, solą i pieprzem do smaku.
-5. Wylej masę na wierzch tarty i piecz przez 45 minut w 200°C.
+5. Wylej masę na wierzch tarty i piecz 45 minut w temperaturze 200°C.
 6. Gotowe, smacznego!
