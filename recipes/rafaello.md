@@ -30,10 +30,10 @@ publishedAt: '2026-08-05T17:02:01+02:00'
 
 ## Przygotowanie
 
-1. Z litra mleka odlać 1 szklankę i rozrobić w niej obie mąki.
-2. Resztę mleka zagotować z cukrem i cukrem waniliowym.
-3. Gdy mleko się zagotuje, dodać rozrobione z mlekiem mąki i mieszać, aż do zagotowania – postępować jak z budyniem. Następnie masę lekko przestudzić.
-4. W osobnej misce ubić masło, następnie kontynuować ubijanie, dodając po łyżce letniej masy. Następnie dodać wiórki kokosowe (odsypać część do dekoracji).
-5. Przekładać krakersy masą, aż do wyczerpania składników. Posypać wierzch pozostałymi wiórkami kokosowymi.
-6. Zostawić na noc w lodówce.
+1. Z litra mleka odlej 1 szklankę i rozrób w niej obie mąki.
+2. Resztę mleka zagotuj z cukrem i cukrem waniliowym.
+3. Gdy mleko się zagotuje, wlej mąki rozrobione w mleku. Doprowadź do wrzenia, cały czas mieszając jak przy gotowaniu budyniu. Odstaw masę do lekkiego przestudzenia.
+4. W osobnej misce ubij masło, następnie kontynuuj ubijanie, dodając po łyżce letniej masy. Następnie dodaj wiórki kokosowe (odsyp część do dekoracji).
+5. Przekładaj krakersy masą, aż do wyczerpania składników. Posyp wierzch pozostałymi wiórkami kokosowymi.
+6. Zostaw na noc w lodówce.
 7. Gotowe, smacznego!

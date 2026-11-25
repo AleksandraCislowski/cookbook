@@ -49,7 +49,7 @@ publishedAt: '2026-11-12T06:24:21+01:00'
 
 1. Zmiksuj serek wiejski z jajkami, mąką pszenną i erytrytolem na gładką masę.
 2. Blachę wyłóż papierem do pieczenia. Wylej masę i rozprowadź ją cienką warstwą, formując duży prostokąt.
-3. Piecz 20 minut w temperaturze 180°C.
+3. Piecz 20 minut w temperaturze 190°C.
 4. Przygotuj kruszonkę: rozpuść masło w garnuszku i lekko przestudź. Dodaj 40g mąki pszennej, erytrytol i cynamon. Wymieszaj łyżką, a następnie rozetrzyj palcami na grudki i rozsyp na osobnej blasze wyłożonej papierem do pieczenia.
 5. Piecz 12 minut w temperaturze 180°C, aż kruszonka się zarumieni. Odstaw do wystudzenia.
 6. Jagody przełóż do garnka, dodaj miód i gotuj, aż owoce puszczą sok. Dosyp mąkę ziemniaczaną i energicznie wymieszaj. Gotuj jeszcze chwilę, aż powstanie gęsta frużelina. Odstaw do wystudzenia.

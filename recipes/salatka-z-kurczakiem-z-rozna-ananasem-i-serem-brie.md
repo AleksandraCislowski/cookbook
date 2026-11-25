@@ -31,12 +31,12 @@ publishedAt: '2026-09-06T09:09:04+02:00'
 
 ## Przygotowanie
 
-1. Sałatę porwać na mniejsze kawałki i rozłożyć na talerzach albo w misce.
-2. Mięso z udek kurczaka oddzielić od kości i podzielić na mniejsze kawałki.
-3. Ser brie pokroić w plasterki albo większą kostkę.
-4. Ananasa odsączyć z zalewy i pokroić na kawałki, jeśli jest w plastrach.
-5. Ułożyć kurczaka, brie i ananasa na sałacie.
-6. Doprawić solą oraz świeżo zmielonym pieprzem do smaku.
+1. Sałatę porwij na mniejsze kawałki i rozłóż na talerzach albo w misce.
+2. Mięso z udek kurczaka oddziel od kości i podziel na mniejsze kawałki.
+3. Ser brie pokrój w plasterki albo większą kostkę.
+4. Ananasa odsącz z zalewy i pokrój na kawałki, jeśli jest w plastrach.
+5. Ułóż kurczaka, brie i ananasa na sałacie.
+6. Dopraw solą oraz świeżo zmielonym pieprzem do smaku.
 7. Gotowe, smacznego!
 
 ## Notatki

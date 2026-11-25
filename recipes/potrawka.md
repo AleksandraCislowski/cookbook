@@ -34,7 +34,7 @@ publishedAt: '2026-06-19'
 
 ## Przygotowanie
 
-1. Ryż ugotuj wg instrukcji na opakowaniu.
+1. Ryż ugotuj według instrukcji na opakowaniu.
 2. Na patelni rozpuść masło.
 3. Dodaj mąkę i podsmaż chwilę, cały czas mieszając.
 4. Dolej rosół i dokładnie mieszaj, aż sos zgęstnieje.

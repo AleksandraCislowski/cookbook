@@ -34,9 +34,9 @@ publishedAt: '2026-09-01T07:16:35+02:00'
 
 ## Przygotowanie
 
-1. Cebulę pokroić w drobną kostkę i podsmażyć na patelni razem z oliwą.
-2. Kurki oczyścić i pokroić na mniejsze kawałki, dodać do cebuli i podsmażać jeszcze chwilę.
-3. Doprawić solą i pieprzem do smaku.
-4. Na patelnię dodać ryż, podsmażyć chwilę. Następnie partiami wlewać bulion i gotować do odparowania płynu. Czynność powtarzać do wyczerpania bulionu.
-5. Gdy ryż wchłonie cały płyn i będzie miękki, dodać starty ser oraz masło i całość dobrze wymieszać, aż powstanie kremowy sos.
+1. Cebulę pokrój w drobną kostkę i podsmaż na patelni razem z oliwą.
+2. Kurki oczyść i pokrój na mniejsze kawałki, dodaj do cebuli i podsmażaj jeszcze chwilę.
+3. Dopraw solą i pieprzem do smaku.
+4. Na patelnię dodaj ryż, podsmaż chwilę. Następnie partiami wlewaj bulion i gotuj do odparowania płynu. Czynność powtarzaj do wyczerpania bulionu.
+5. Gdy ryż wchłonie cały płyn i będzie miękki, dodaj starty ser oraz masło i całość dobrze wymieszaj, aż powstanie kremowy sos.
 6. Gotowe, smacznego!

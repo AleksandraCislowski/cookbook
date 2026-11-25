@@ -42,7 +42,7 @@ publishedAt: '2026-09-14T17:53:13+02:00'
 6. W misce wymieszaj śmietanę obiadową z musztardą i kilkoma łyżkami gorącego bulionu z patelni.
 7. Zahartowaną śmietanę wlej do pulpetów i wymieszaj.
 8. Mąkę rozrób w małej ilości zimnej wody, wlej do sosu i gotuj jeszcze chwilę, aż sos zgęstnieje. W razie potrzeby dopraw solą i pieprzem.
-9. W osobnym garnku ugotuj brukselkę w osolonej wodzie, aż będzie miękka, ale nadal jędrna (5-8 minut).
+9. W osobnym garnku ugotuj brukselkę w osolonej wodzie, aż będzie miękka, ale nadal jędrna (5–8 minut).
 10. Pulpety podawaj z sosem śmietanowo-musztardowym i gotowaną brukselką.
 11. Gotowe, smacznego!
 

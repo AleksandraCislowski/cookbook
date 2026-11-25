@@ -39,17 +39,17 @@ publishedAt: '2026-09-01T07:16:49+02:00'
 - 1 łyżka sosu ostrygowego
 - 1 łyżka octu ryżowego
 - 1 łyżeczka miodu
-- 1 łyżka mąki ziemniaczanej rozrobionej w 3 łyżkach zimnej wody (slurry)
+- 1 łyżka mąki ziemniaczanej rozrobionej w 3 łyżkach zimnej wody
 
 ## Przygotowanie
 
-1. Mięso pokroić na większe kąski, przełożyć do miski i dodać składniki do marynaty. Odstawić minimum na pół godziny.
-2. Rozgrzać Ninja Cooker przez 5 minut na 180°C na programie Air Crisp.
-3. Kawałki kurczaka obtoczyć w skrobi ziemniaczanej, ułożyć w koszyczku do Ninja Cooker na kawałku pergaminu.
-4. Ustaw Air Crisp na tej samej temperaturze i piecz przez 16 minut.
-5. Na patelni podsmażyć czosnek przeciśnięty przez praskę wraz z olejem kokosowym i imbirem. Następnie dodać resztę składników na sos (oprócz slurry) i chwilę pogotować na małym ogniu.
-6. Do sosu dodać slurry i gotować chwilę, ciągle mieszając, aż sos zgęstnieje.
-7. Upieczone kawałki kurczaka przełożyć do sosu i wymieszać tak, aby każdy kawałek był dokładnie pokryty sosem.
+1. Mięso pokrój na większe kąski, przełóż do miski i dodaj składniki do marynaty. Odstaw minimum na pół godziny.
+2. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 180°C w programie Air Crisp.
+3. Kawałki kurczaka obtocz w skrobi ziemniaczanej, ułóż w koszyczku do Ninja Cooker na kawałku pergaminu.
+4. Ustaw Air Crisp w tej samej temperaturze i piecz przez 16 minut.
+5. Na patelni podsmaż czosnek przeciśnięty przez praskę wraz z olejem kokosowym i imbirem. Następnie dodaj resztę składników na sos (oprócz zawiesiny) i chwilę pogotuj na małym ogniu.
+6. Dodaj do sosu zawiesinę ze skrobi i wody. Gotuj chwilę, cały czas mieszając, aż sos zgęstnieje.
+7. Przełóż upieczone kawałki kurczaka do sosu i wymieszaj, żeby sos je oblepił.
 8. Gotowe, smacznego!
 
 ## Notatki

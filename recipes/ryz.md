@@ -28,11 +28,11 @@ publishedAt: '2026-10-11T18:15:43+02:00'
 
 ## Przygotowanie
 
-1. Ryż wsypać na sitko i przepłukać gorącą wodą.
-2. Do naczynia Ninja Cooker wsypać ryż, sól i zalać wodą.
-3. Nastawić na program Pressure, z zamkniętym odpowietrznikiem, na 3 minuty. Następnie odczekać jeszcze 10 minut, a potem wypuścić pozostałą parę.
-4. Po wypuszczeniu pary delikatnie przemieszać ryż.
-5. Odstawić na chwilę pod przykryciem, żeby ryż wyrównał wilgotność.
+1. Ryż wsyp na sitko i przepłucz gorącą wodą.
+2. Wsyp ryż i sól do naczynia Ninja Cooker, a następnie wlej wodę.
+3. Ustaw program Pressure na 3 minuty i zamknij odpowietrznik. Po zakończeniu programu odczekaj 10 minut i wypuść pozostałą parę.
+4. Po wypuszczeniu pary delikatnie przemieszaj ryż.
+5. Odstaw na chwilę pod przykryciem, żeby ryż równomiernie wchłonął wilgoć.
 6. Gotowe, smacznego!
 
 ## Notatki

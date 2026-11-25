@@ -49,7 +49,7 @@ publishedAt: '2026-09-28T20:50:20+02:00'
 3. Szalotki i czosnek drobno posiekaj.
 4. Na dużej patelni lub w garnku rozgrzej oliwę i zeszklij szalotki.
 5. Dodaj czosnek i smaż krótko, aż zacznie pachnieć.
-6. Wsyp ryż do risotto i smaż 1-2 minuty, mieszając, aż ziarenka lekko pokryją się oliwą.
+6. Wsyp ryż do risotto i smaż 1–2 minuty, mieszając, aż ziarenka lekko pokryją się oliwą.
 7. Dolewaj stopniowo ciepły bulion, mieszając i czekając, aż ryż wchłonie płyn przed dodaniem kolejnej porcji.
 8. Szpinak sparz wrzątkiem, odcedź i lekko odciśnij.
 9. Do kielicha blendera przełóż sparzony szpinak, bazylię, sok z cytryny, jogurt grecki i parmezan, a następnie zblenduj na gładki zielony sos.

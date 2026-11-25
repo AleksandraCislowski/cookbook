@@ -29,12 +29,12 @@ publishedAt: '2026-08-04T20:52:01+02:00'
 
 ## Przygotowanie
 
-1. Żółtka zmiksować z cukrem pudrem i cukrem waniliowym.
-2. Białka ubić ze szczyptą soli.
-3. Połączyć obie masy z resztą składników.
-4. Piecz 10min w 190°C w prostokątnej formie (ok. 40 × 25cm).
-5. Wyjąć z formy i zwinąć na ściereczce oprószonej cukrem pudrem.
-6. Rozwinąć, posmarować dżemem i zwinąć z powrotem.
+1. Żółtka zmiksuj z cukrem pudrem i cukrem waniliowym.
+2. Białka ubij ze szczyptą soli.
+3. Połącz obie masy z resztą składników.
+4. Piecz 10 minut w temperaturze 190°C w prostokątnej formie (ok. 40 × 25cm).
+5. Wyjmij z formy i zwiń na ściereczce oprószonej cukrem pudrem.
+6. Rozwiń, posmaruj dżemem i zwiń z powrotem.
 7. Gotowe, smacznego!
 
 ## Notatki
