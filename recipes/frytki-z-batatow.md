@@ -28,11 +28,11 @@ publishedAt: '2026-06-19'
 
 ## Przygotowanie
 
-1. Rozgrzać Ninja Cooker przez 5 minut na 200°C na programie Air Crisp.
-2. Zamrożone frytki wsypać do koszyczka, skropić oliwą.
-3. Ustaw Air Crisp na tej samej temperaturze i piecz przez 16 minut.
-4. W połowie programu otworzyć i przemieszać frytki.
-5. Przed podaniem posypać solą.
+1. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 200°C w programie Air Crisp.
+2. Zamrożone frytki wsyp do koszyczka, skrop oliwą.
+3. Ustaw Air Crisp w tej samej temperaturze i piecz przez 16 minut.
+4. W połowie programu otwórz i przemieszaj frytki.
+5. Przed podaniem posyp solą.
 6. Gotowe, smacznego!
 
 ## Notatki

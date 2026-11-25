@@ -28,11 +28,11 @@ publishedAt: '2026-07-31T07:54:07+02:00'
 
 ## Przygotowanie
 
-1. Czekoladę rozpuścić w kąpieli wodnej.
-2. W kielichu blendera umieścić obrane ze skórki banany, kakao, odżywkę białkową oraz rozpuszczoną czekoladę. Całość zblendować na gładką masę.
-3. Na dno foremki wyłożyć papier do pieczenia, wysypać maliny oraz borówki.
-4. Zalać owoce bananowo-czekoladową masą i wstawić do zamrażarki na minimum 2h.
-5. Następnie wyjąć z foremki i podzielić na mniejsze batony.
+1. Czekoladę rozpuść w kąpieli wodnej.
+2. W kielichu blendera umieść obrane ze skórki banany, kakao, odżywkę białkową oraz rozpuszczoną czekoladę. Całość zblenduj na gładką masę.
+3. Na dno foremki wyłóż papier do pieczenia, wysyp maliny oraz borówki.
+4. Zalej owoce bananowo-czekoladową masą i wstaw do zamrażarki na co najmniej 2 godziny.
+5. Następnie wyjmij z foremki i podziel na mniejsze batony.
 6. Gotowe, smacznego!
 
 ## Notatki

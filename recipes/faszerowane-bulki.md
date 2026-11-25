@@ -39,12 +39,12 @@ publishedAt: '2026-06-13'
 
 ## Przygotowanie
 
-1. Mięso pokrój w drobną kostkę, dodaj przyprawy wg uznania, posiekany czosnek i podsmaż na odrobinie oliwy, następnie przełóż do miseczki.
+1. Mięso pokrój w drobną kostkę, dodaj przyprawy według uznania, posiekany czosnek i podsmaż na odrobinie oliwy, następnie przełóż do miseczki.
 2. Pokrój paprykę i cebulę w drobną kostkę i dodaj do mięsa.
 3. Dodaj jajko i trochę startego sera, całość wymieszaj.
-4. Bułki przekrój zgodnie z liniami wypieku, żeby utworzyć gniazdo w środku każdej z nich.
+4. Natnij bułki wzdłuż nacięć na skórce, żeby zrobić miejsce na farsz.
 5. Nakładaj farsz do środka, starając się nie rozerwać wierzchu bułek.
-6. Posyp startym serem i piecz w 200°C przez około 15 minut, aż bułki będą chrupiące, a ser się roztopi i lekko zarumieni.
+6. Posyp startym serem i piecz około 15 minut w temperaturze 200°C, aż bułki będą chrupiące, a ser się roztopi i lekko zarumieni.
 7. Gotowe, smacznego!
 
 ## Notatki

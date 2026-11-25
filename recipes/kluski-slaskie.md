@@ -29,11 +29,11 @@ publishedAt: '2026-07-27T06:43:19+02:00'
 
 ## Przygotowanie
 
-1. Ziemniaki obrać ze skórki i ugotować w osolonej wodzie do miękkości.
-2. Po przestudzeniu ugnieść ziemniaki na gładką masę.
-3. Dodać mąkę ziemniaczaną, jajko oraz sól, a następnie wyrobić ciasto.
-4. Formować kulki, które należy następnie spłaszczyć i wykonać niewielki otwór na wierzchu każdej z nich.
-5. Gotować w osolonej wodzie 30 sekund od wypłynięcia na wierzch.
+1. Ziemniaki obierz ze skórki i ugotuj w osolonej wodzie do miękkości.
+2. Po przestudzeniu ugnieć ziemniaki na gładką masę.
+3. Dodaj mąkę ziemniaczaną, jajko oraz sól, a następnie wyrób ciasto.
+4. Uformuj kulki, lekko je spłaszcz i zrób palcem małe wgłębienie w każdej z nich.
+5. Gotuj w osolonej wodzie 30 sekund od wypłynięcia na wierzch.
 6. Gotowe, smacznego!
 
 ## Notatki

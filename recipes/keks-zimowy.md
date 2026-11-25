@@ -38,10 +38,10 @@ publishedAt: '2026-08-14T08:14:09+02:00'
 
 ## Przygotowanie
 
-1. Jajka utrzeć z cukrem.
-2. Dodać resztę składników na ciasto i zmiksować na gładką masę.
-3. Dodać owoce i bakalie i wymieszać.
-4. Piecz 60min w 180°C.
+1. Jajka utrzyj z cukrem.
+2. Dodaj resztę składników na ciasto i zmiksuj na gładką masę.
+3. Dodaj owoce i bakalie i wymieszaj.
+4. Piecz 60 minut w temperaturze 180°C.
 5. Gotowe, smacznego!
 
 ## Notatki

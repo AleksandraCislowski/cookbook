@@ -24,10 +24,10 @@ publishedAt: '2026-09-07T18:00:58+02:00'
 
 ## Przygotowanie
 
-1. Czekoladę przełożyć do garnka.
-2. Zalać śmietanką i podgrzewać, aż czekolada się rozpuści.
-3. Wymieszać na gładką, jednolitą masę.
-4. Używać do obkładania tortu, gdy ganache ma konsystencję gęstej pasty.
+1. Czekoladę przełóż do garnka.
+2. Zalej śmietanką i podgrzewaj, aż czekolada się rozpuści.
+3. Wymieszaj na gładką, jednolitą masę.
+4. Używaj do obkładania tortu, gdy ganache ma konsystencję gęstej pasty.
 5. Gotowe, smacznego!
 
 ## Notatki

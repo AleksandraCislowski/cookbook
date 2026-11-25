@@ -28,10 +28,10 @@ publishedAt: '2026-06-23T07:59:41+02:00'
 
 ## Przygotowanie
 
-1. Rozgrzej Ninja Cooker przez 5 minut na 240°C na programie Grill.
+1. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 240°C w programie Grill.
 2. Kiełbaski natnij wzdłuż i rozchyl, tworząc miejsce na ser.
 3. Ser feta pokrój w kostkę lub paski i ułóż w łódeczkach z kiełbasy.
 4. Posyp przyprawą do grilla.
 5. Przełóż kiełbaski na kratkę do pieczenia.
-6. Ustaw Grill na tej samej temperaturze i piecz przez 15 minut.
+6. Ustaw Grill w tej samej temperaturze i piecz przez 15 minut.
 7. Gotowe, smacznego!

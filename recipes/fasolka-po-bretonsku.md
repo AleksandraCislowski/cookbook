@@ -43,7 +43,7 @@ publishedAt: '2026-08-09T15:42:35+02:00'
 2. Dodaj pokrojoną w plastry kiełbasę.
 3. Dodaj pokrojoną w kostkę cebulę, paprykę oraz pomidora.
 4. Dodaj passatę pomidorową, wodę, keczup oraz przyprawy i dobrze wymieszaj.
-5. Wstaw do Ninja Cooker na program Slow Cook High (4h).
+5. Wstaw do Ninja Cooker na program Slow Cook High (4 godziny).
 6. Gotowe, smacznego!
 
 ## Notatki

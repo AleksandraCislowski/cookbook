@@ -24,8 +24,8 @@ publishedAt: '2026-08-30T19:50:10+02:00'
 
 ## Przygotowanie
 
-1. Ugotowaną marchewkę rozgnieść, następnie dodać mąkę i zagnieść jednolite ciasto.
-2. Formować średniej wielkości okrągłe kluski, które należy ugotować w osolonej wodzie, 30 sekund od wypłynięcia na powierzchnię.
+1. Ugotowaną marchewkę rozgnieć, następnie dodaj mąkę i zagnieć jednolite ciasto.
+2. Uformuj okrągłe kluski średniej wielkości. Gotuj w osolonej wodzie jeszcze 30 sekund od chwili, gdy wypłyną.
 3. Gotowe, smacznego!
 
 ## Notatki

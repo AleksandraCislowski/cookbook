@@ -35,11 +35,11 @@ publishedAt: '2026-07-06T06:25:29+02:00'
 
 ## Przygotowanie
 
-1. Jajka ubić z cukrem na puszystą masę. Dodać pozostałe składniki na babeczki (oprócz owoców), następnie zmiksować wszystko na jednolitą, gęstą masę.
-2. Przełożyć ciasto do foremek lub papilotek.
-3. Brzoskwinie pokroić w kostkę, ułożyć na wierzch ciasta.
-4. Składniki na kruszonkę rozetrzeć w misce, aż zaczną tworzyć się pojedyncze, większe grudki ciasta. Następnie wysypać kruszonkę na owoce.
-5. Piecz w temperaturze 180°C przez 25 minut.
+1. Jajka ubij z cukrem na puszystą masę. Dodaj pozostałe składniki na babeczki (oprócz owoców), następnie zmiksuj wszystko na jednolitą, gęstą masę.
+2. Przełóż ciasto do foremek lub papilotek.
+3. Brzoskwinie pokrój w kostkę, ułóż na wierzchu ciasta.
+4. Składniki na kruszonkę rozetrzyj w misce, aż powstaną większe grudki. Rozsyp kruszonkę na owocach.
+5. Piecz 25 minut w temperaturze 180°C.
 6. Gotowe, smacznego!
 
 ## Notatki

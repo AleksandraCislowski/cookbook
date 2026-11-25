@@ -26,8 +26,8 @@ publishedAt: '2026-08-04T20:51:30+02:00'
 
 ## Przygotowanie
 
-1. Masło roztopić w rondelku, dodać cukier, wodę i kakao.
-2. Wymieszać i zagotować do uzyskania jednolitej, lśniącej masy.
+1. Masło roztop w rondelku, dodaj cukier, wodę i kakao.
+2. Wymieszaj i zagotuj do uzyskania jednolitej, lśniącej masy.
 3. Gotowe, smacznego!
 
 ## Notatki

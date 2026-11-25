@@ -47,13 +47,13 @@ publishedAt: '2026-08-09T15:42:25+02:00'
 
 ## Przygotowanie
 
-1. Do garnka wrzucić mięso pokrojone w kostkę.
-2. Dodać pokrojoną w większe kawałki paprykę oraz pieczarki pokrojone w plastry.
-3. Dodać pokrojoną w kostkę cebulę oraz ogórek konserwowy.
-4. Dodać czosnek przeciśnięty przez praskę, passatę pomidorową, wodę oraz musztardę.
-5. Dodać przyprawy według uznania i zamieszać całość.
-6. Wstawić do Ninja Cooker na program Slow Cook Low (8h).
-7. Mąkę rozrobić w 2 łyżkach zimnej wody. Gulasz przełożyć do garnka, dodać zawiesinę i zagotować, mieszając, aż sos zgęstnieje.
+1. Do garnka wrzuć mięso pokrojone w kostkę.
+2. Dodaj pokrojoną w większe kawałki paprykę oraz pieczarki pokrojone w plastry.
+3. Dodaj pokrojoną w kostkę cebulę oraz ogórek konserwowy.
+4. Dodaj czosnek przeciśnięty przez praskę, passatę pomidorową, wodę oraz musztardę.
+5. Dodaj przyprawy według uznania i zamieszaj całość.
+6. Wstaw do Ninja Cooker na program Slow Cook Low (8 godzin).
+7. Mąkę rozrób w 2 łyżkach zimnej wody. Gulasz przełóż do garnka, dodaj zawiesinę i zagotuj, mieszając, aż sos zgęstnieje.
 8. Gotowe, smacznego!
 
 ## Notatki

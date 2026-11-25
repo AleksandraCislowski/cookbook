@@ -58,20 +58,20 @@ publishedAt: '2026-10-10T22:44:09+02:00'
 ## Przygotowanie
 
 1. Ząbki czosnku w łupinkach posyp solą i zawiń w folię aluminiową.
-2. Piecz 60 minut w 200°C, aż czosnek będzie miękki i złocisty.
+2. Piecz 60 minut w temperaturze 200°C, aż czosnek będzie miękki i złocisty.
 3. W tym czasie pokrój czerwone cebule w drobną kostkę.
 4. W dużej misce połącz mięso mielone, keczup, przeciśnięty czosnek, pokrojoną cebulę, sól, pieprz, wędzoną paprykę, czosnek granulowany, majeranek i przyprawę do mięs.
-5. Wyrabiaj masę dłońmi przez 2-3 minuty, aż będzie kleista i dobrze połączona.
+5. Wyrabiaj masę dłońmi przez 2–3 minuty, aż będzie kleista i dobrze połączona.
 6. Rozprowadź masę na blasze wyłożonej papierem do pieczenia w prostokąt o grubości około 1cm.
 7. Natnij masę nożem na paski o szerokości około 2cm.
-8. Piecz 20 minut w 200°C.
+8. Piecz 20 minut w temperaturze 200°C.
 9. Po wyjęciu mięsa odlej wytopiony tłuszcz - nie będzie już potrzebny.
 10. W czasie pieczenia przygotuj sałatkę: czerwoną cebulę pokrój w drobną kostkę, pomidorki koktajlowe pokrój na ćwiartki, a bazylię posiekaj.
 11. Wymieszaj warzywa z oliwą, octem jabłkowym, solą i pieprzem.
 12. Upieczone ząbki czosnku wyciśnij z łupinek do pojemnika blendera.
 13. Dodaj jogurt grecki, sok z cytryny, sól, pieprz i wędzoną paprykę. Zblenduj na gładki sos.
 14. Mini tortillę posmaruj sosem, dodaj pasek kefty i sałatkę.
-15. Zwiń ciasno. Opcjonalnie podpiecz wrap na lekko natłuszczonej patelni przez 1-2 minuty.
+15. Zwiń ciasno. Opcjonalnie podpiecz wrap na lekko natłuszczonej patelni przez 1–2 minuty.
 16. Gotowe, smacznego!
 
 ## Notatki

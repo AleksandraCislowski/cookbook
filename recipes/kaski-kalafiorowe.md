@@ -36,7 +36,7 @@ publishedAt: '2026-08-03T20:54:16+02:00'
 
 1. Połącz ze sobą wszystkie składniki na masę do obtaczania kalafiora w misce i dobrze wymieszaj. Masa powinna mieć konsystencję gęstego ciasta naleśnikowego.
 2. Każdy kawałek ugotowanego kalafiora obtaczaj w masie, a następnie w panko. Układaj kawałeczki na blaszce wyłożonej papierem do pieczenia.
-3. Piecz przez 25 minut w 200°C.
+3. Piecz 25 minut w temperaturze 200°C.
 4. Gotowe, smacznego!
 
 ## Notatki
