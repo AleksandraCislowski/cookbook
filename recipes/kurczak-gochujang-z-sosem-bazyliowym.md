@@ -43,14 +43,14 @@ publishedAt: '2026-06-21T20:34:00+02:00'
 
 ## Przygotowanie
 
-1. Ugotować makaron lub kluski wg instrukcji na opakowaniu.
-2. Na patelni podsmażyć mięso z solą.
-3. Dodać pastę gochujang, tahini, sos sojowy, sok z cytryny i miód. Smażyć chwilę do połączenia składników.
-4. Do blendera dodać wszystkie składniki na sos: bazylię, jajko, serek wiejski, parmezan, wodę i przyprawy.
-5. Zblendować całość na gładką masę.
-6. Przełożyć sos na osobną patelnię, zagotować.
-7. Do sosu dodać makaron lub kluski i całość wymieszać.
-8. Wyłożyć na talerz makaron (lub kluski) z sosem, na wierzch dodać mięso.
+1. Ugotuj makaron lub kluski według instrukcji na opakowaniu.
+2. Na patelni podsmaż mięso z solą.
+3. Dodaj pastę gochujang, tahini, sos sojowy, sok z cytryny i miód. Smaż chwilę do połączenia składników.
+4. Do blendera dodaj wszystkie składniki na sos: bazylię, jajko, serek wiejski, parmezan, wodę i przyprawy.
+5. Zblenduj całość na gładką masę.
+6. Przełóż sos na osobną patelnię, zagotuj.
+7. Do sosu dodaj makaron lub kluski i całość wymieszaj.
+8. Wyłóż na talerz makaron (lub kluski) z sosem, na wierzch dodaj mięso.
 9. Gotowe, smacznego!
 
 ## Notatki

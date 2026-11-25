@@ -45,7 +45,7 @@ publishedAt: '2026-06-21T11:52:00+02:00'
 
 ## Przygotowanie
 
-1. Ryż ugotuj wg instrukcji na opakowaniu.
+1. Ryż ugotuj według instrukcji na opakowaniu.
 2. Kapustę poszatkuj, dodaj do niej ocet ryżowy i cukier, wymieszaj i odstaw.
 3. Pokrój ogórka w plastry i limonkę na ćwiartki.
 4. Edamame zagotuj w osolonej wodzie przez 3 minuty, następnie obierz z łupin.

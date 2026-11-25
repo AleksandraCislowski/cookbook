@@ -51,7 +51,7 @@ publishedAt: '2026-10-19T16:03:51+02:00'
 4. Do miski przełóż mieloną wieprzowinę. Dodaj jajka, panko lub bułkę tartą oraz sól, pieprz i wędzoną paprykę przeznaczone do masy mięsnej. Dokładnie wyrób na jednolitą masę.
 5. Nabieraj porcje mięsa i rozpłaszczaj w dłoniach. Na środku każdej porcji umieść farsz pieczarkowo-serowy. Zamknij go w mięsie, dokładnie zlep brzegi i uformuj kotlety.
 6. Przed smażeniem każdy kotlet dokładnie obtocz w panko ze wszystkich stron.
-7. Smaż kotlety partiami na rozgrzanej patelni na średnim ogniu po 5-6 minut z każdej strony, aż będą rumiane i usmażone w środku.
+7. Smaż kotlety partiami na rozgrzanej patelni na średnim ogniu po 5–6 minut z każdej strony, aż będą rumiane i usmażone w środku.
 8. Gotowe, smacznego!
 
 ## Notatki

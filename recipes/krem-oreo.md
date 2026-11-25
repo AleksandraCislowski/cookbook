@@ -26,11 +26,11 @@ publishedAt: '2026-09-07T18:00:15+02:00'
 
 ## Przygotowanie
 
-1. Śmietankę ubić na sztywną masę.
-2. Dodać mascarpone i krótko wymieszać.
-3. Ciasteczka pokruszyć na małe kawałki i dodać do masy.
-4. Białą czekoladę zetrzeć na tarce i również dodać do masy.
-5. Wymieszać całość.
+1. Śmietankę ubij na sztywną masę.
+2. Dodaj mascarpone i krótko wymieszaj.
+3. Ciasteczka pokrusz na małe kawałki i dodaj do masy.
+4. Białą czekoladę zetrzyj na tarce i również dodaj do masy.
+5. Wymieszaj całość.
 6. Gotowe, smacznego!
 
 ## Notatki

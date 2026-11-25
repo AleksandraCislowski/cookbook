@@ -32,9 +32,9 @@ publishedAt: '2026-09-06T07:54:11+02:00'
 
 ## Przygotowanie
 
-1. Jajka utrzeć z cukrem.
-2. Dodać resztę składników i zmiksować na gładką masę.
-3. Ciasto wylać na blachę.
-4. Na wierzchu poukładać owoce i lekko wcisnąć je w masę.
-5. Piecz 45-60min w 175°C.
+1. Jajka utrzyj z cukrem.
+2. Dodaj resztę składników i zmiksuj na gładką masę.
+3. Ciasto wylej na blachę.
+4. Na wierzchu poukładaj owoce i lekko wciśnij je w masę.
+5. Piecz 45–60 minut w temperaturze 175°C.
 6. Gotowe, smacznego!

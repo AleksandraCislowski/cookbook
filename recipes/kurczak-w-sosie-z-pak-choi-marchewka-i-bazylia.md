@@ -38,12 +38,12 @@ publishedAt: '2026-07-27T06:44:26+02:00'
 
 ## Przygotowanie
 
-1. Kluski ugotować zgodnie z instrukcją na opakowaniu.
-2. Mięso pokroić w kostkę, przyprawić według uznania i podsmażyć na patelni na niewielkiej ilości oliwy.
-3. Dodać pokrojoną w talarki marchewkę oraz poszatkowanego pak choi i dalej podsmażać.
-4. Dodać poszatkowaną bazylię, następnie całość zalać wodą i chwilę dusić na małym ogniu.
-5. Dodać śmietanę i chwilę pogotować.
-6. Sos wyłożyć na kluski, podawać z ulubioną surówką.
+1. Kluski ugotuj zgodnie z instrukcją na opakowaniu.
+2. Mięso pokrój w kostkę, przypraw według uznania i podsmaż na patelni na niewielkiej ilości oliwy.
+3. Dodaj pokrojoną w talarki marchewkę oraz poszatkowanego pak choi i dalej podsmażaj.
+4. Dodaj poszatkowaną bazylię, następnie całość zalej wodą i chwilę duś na małym ogniu.
+5. Dodaj śmietanę i chwilę pogotuj.
+6. Sos wyłóż na kluski, podawaj z ulubioną surówką.
 7. Gotowe, smacznego!
 
 ## Notatki

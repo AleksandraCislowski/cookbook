@@ -44,14 +44,14 @@ publishedAt: '2026-07-06T06:26:43+02:00'
 
 ## Przygotowanie
 
-1. Mięso pokroić na większe kąski, przełożyć do miski i dodać składniki do marynaty. Odstawić minimum na pół godziny.
-2. Ryż ugotować zgodnie z instrukcją na opakowaniu.
-3. Ogórka pokroić w półplastry.
-4. Rozgrzać Ninja Cooker przez 5 minut na 180°C na programie Air Crisp.
-5. Kawałki kurczaka obtoczyć w skrobi ziemniaczanej, ułożyć połowę porcji w koszyczku do Ninja Cooker na kawałku pergaminu.
-6. Ustaw Air Crisp na tej samej temperaturze i piecz przez 16 minut.
-7. Następnie w ten sam sposób upiec drugą partię kurczaka.
-8. Na patelnię dodać wszystkie składniki na sos, gotować chwilkę, aż zgęstnieje.
-9. Upieczone kawałki kurczaka przełożyć do sosu i wymieszać tak, aby każdy kawałek był dokładnie pokryty sosem.
-10. Posypać kurczaka sezamem, podawać z ryżem i ogórkiem.
+1. Mięso pokrój na większe kąski, przełóż do miski i dodaj składniki do marynaty. Odstaw minimum na pół godziny.
+2. Ryż ugotuj zgodnie z instrukcją na opakowaniu.
+3. Ogórka pokrój w półplastry.
+4. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 180°C w programie Air Crisp.
+5. Kawałki kurczaka obtocz w skrobi ziemniaczanej, ułóż połowę porcji w koszyczku do Ninja Cooker na kawałku pergaminu.
+6. Ustaw Air Crisp w tej samej temperaturze i piecz przez 16 minut.
+7. W ten sam sposób upiecz drugą partię kurczaka.
+8. Przełóż na patelnię wszystkie składniki sosu i gotuj chwilę, aż sos zgęstnieje.
+9. Przełóż upieczone kawałki kurczaka do sosu i wymieszaj, żeby sos je oblepił.
+10. Posyp kurczaka sezamem, podawaj z ryżem i ogórkiem.
 11. Gotowe, smacznego!

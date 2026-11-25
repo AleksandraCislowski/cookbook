@@ -39,6 +39,6 @@ publishedAt: '2026-09-12T08:04:58+02:00'
 2. Papryki i cukinie pokrój w większą kostkę.
 3. Do misy wolnowaru dodaj kiełbasę, cebulę, czosnek, papryki, cukinie i krojone pomidory.
 4. Dodaj przyprawy i wymieszaj całość.
-5. Wstaw do Ninja Cooker na program Slow Cook - High (4h).
+5. Wstaw do Ninja Cooker na program Slow Cook - High (4 godziny).
 6. Podawaj z ulubionym pieczywem.
 7. Gotowe, smacznego!

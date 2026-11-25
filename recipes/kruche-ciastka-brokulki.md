@@ -34,13 +34,13 @@ publishedAt: '2026-09-06T09:06:19+02:00'
 
 ## Przygotowanie
 
-1. Miękkie masło utrzeć z cukrem na jasną, puszystą masę.
-2. Dodać jajko oraz ekstrakt waniliowy i dalej ucierać.
-3. Dodać barwnik oraz suche składniki do masy maślanej i wyrobić ciasto na jednolitą masę.
-4. Rozwałkować ciasto na grubość około 0,5cm.
-5. Wycinać kształty i układać je na blasze.
-6. Piecz 10min w 190°C lub do lekkiego zezłocenia.
-7. Po wystudzeniu udekorować czekoladą i innymi dodatkami według uznania.
+1. Miękkie masło utrzyj z cukrem na jasną, puszystą masę.
+2. Dodaj jajko oraz ekstrakt waniliowy i dalej ucieraj.
+3. Dodaj barwnik oraz suche składniki do masy maślanej i wyrób ciasto na jednolitą masę.
+4. Rozwałkuj ciasto na grubość około 0,5cm.
+5. Wycinaj kształty i układaj je na blasze.
+6. Piecz 10 minut w temperaturze 190°C lub do lekkiego zezłocenia.
+7. Po wystudzeniu udekoruj czekoladą i innymi dodatkami według uznania.
 8. Gotowe, smacznego!
 
 ## Notatki

@@ -26,8 +26,8 @@ publishedAt: '2026-07-13T06:38:54+02:00'
 
 ## Przygotowanie
 
-1. Arbuza pokroić na mniejsze kawałki, usunąć z nich pestki. Następnie zblendować go razem z miętą, sokiem z cytryny oraz miodem.
-2. Przełożyć do foremek do robienia lodów na patyczku i wstawić do zamrażarki na minimum 4h.
+1. Arbuza pokrój na mniejsze kawałki, usuń z nich pestki. Następnie zblenduj go razem z miętą, sokiem z cytryny oraz miodem.
+2. Przełóż do foremek do robienia lodów na patyczku i wstaw do zamrażarki na co najmniej 4 godziny.
 3. Gotowe, smacznego!
 
 ## Notatki

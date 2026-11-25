@@ -27,9 +27,9 @@ publishedAt: '2026-07-13T06:30:44+02:00'
 
 ## Przygotowanie
 
-1. Arbuza pokroić na mniejsze kawałki, usunąć z nich pestki. Następnie zblendować go razem z miętą, sokiem z cytryny i limonki oraz miodem.
-2. Arbuzową pulpę przelać do dzbanka, dodać wody, aż do uzyskania odpowiedniej konsystencji napoju.
-3. Podawać schłodzone, z kostkami lodu.
+1. Arbuza pokrój na mniejsze kawałki, usuń z nich pestki. Następnie zblenduj go razem z miętą, sokiem z cytryny i limonki oraz miodem.
+2. Arbuzową pulpę przelej do dzbanka, dodaj wody, aż do uzyskania odpowiedniej konsystencji napoju.
+3. Podawaj schłodzone, z kostkami lodu.
 4. Gotowe, smacznego!
 
 ## Notatki

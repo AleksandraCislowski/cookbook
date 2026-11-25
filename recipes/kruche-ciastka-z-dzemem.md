@@ -34,9 +34,9 @@ publishedAt: '2026-08-04T20:52:16+02:00'
 
 ## Przygotowanie
 
-1. Składniki na ciasto zagnieść, aż powstanie gładka, jednolita masa.
-2. Ciasto rozwałkować na około 1cm grubości, następnie wycinać kółka i w każdym z nich zrobić zagłębienie, do którego należy nałożyć porcję dżemu.
-3. Piecz 30 minut w 180°C.
+1. Składniki na ciasto zagnieć, aż powstanie gładka, jednolita masa.
+2. Rozwałkuj ciasto na grubość około 1cm i wytnij kółka. Zrób wgłębienie w każdym ciastku i nałóż do niego porcję dżemu.
+3. Piecz 30 minut w temperaturze 180°C.
 4. Gotowe, smacznego!
 
 ## Notatki

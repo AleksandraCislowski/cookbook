@@ -52,6 +52,6 @@ publishedAt: '2026-07-06T06:27:18+02:00'
 4. Na blaszkę wyłóż odrobinę sosu beszamelowego, a następnie ułóż warstwę makaronu. Na makaron wyłóż część mięsa z sosem pomidorowym.
 5. Posyp mięso warstwą sera i polej sosem beszamelowym.
 6. Układaj na zmianę makaron, mięso z sosem pomidorowym, ser oraz sos beszamelowy, aż do wyczerpania składników. Pilnuj, żeby ostatnią warstwą na wierzchu nie był makaron.
-7. Przykryj formę folią aluminiową i piecz w 180°C przez 45 minut.
+7. Przykryj formę folią aluminiową i piecz 45 minut w temperaturze 180°C.
 8. Zdejmij folię i zapiekaj jeszcze kilka minut, jeśli chcesz mieć bardziej chrupiący ser na wierzchu.
 9. Gotowe, smacznego!

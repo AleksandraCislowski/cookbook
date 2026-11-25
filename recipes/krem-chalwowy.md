@@ -25,11 +25,11 @@ publishedAt: '2026-09-07T18:00:24+02:00'
 
 ## Przygotowanie
 
-1. 125g chałwy rozpuścić w śmietance, uważając, żeby jej nie zagotować.
-2. Masę schłodzić w lodówce przez noc.
-3. Następnego dnia ubić schłodzoną masę na sztywno.
-4. Dodać mascarpone i krótko wymieszać.
-5. Dodać pozostałą pokruszoną chałwę i wymieszać.
+1. 125g chałwy rozpuść w śmietance, uważając, żeby jej nie zagotować.
+2. Masę schłodź w lodówce przez noc.
+3. Następnego dnia ubij schłodzoną masę na sztywno.
+4. Dodaj mascarpone i krótko wymieszaj.
+5. Dodaj pozostałą pokruszoną chałwę i wymieszaj.
 6. Gotowe, smacznego!
 
 ## Notatki

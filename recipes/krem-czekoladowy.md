@@ -25,11 +25,11 @@ publishedAt: '2026-09-07T18:00:07+02:00'
 
 ## Przygotowanie
 
-1. Czekoladę rozpuścić w kąpieli wodnej i lekko przestudzić.
-2. Śmietankę ubić na sztywno.
-3. Dodać mascarpone i krótko zmiksować.
-4. Dodać rozpuszczoną czekoladę i zmiksować na gładką masę.
-5. Schłodzić krem w lodówce, aż stężeje.
+1. Czekoladę rozpuść w kąpieli wodnej i lekko przestudź.
+2. Śmietankę ubij na sztywno.
+3. Dodaj mascarpone i krótko zmiksuj.
+4. Dodaj rozpuszczoną czekoladę i zmiksuj na gładką masę.
+5. Schłodź krem w lodówce, aż stężeje.
 6. Gotowe, smacznego!
 
 ## Notatki

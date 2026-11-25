@@ -31,10 +31,10 @@ publishedAt: '2026-07-07T07:06:18+02:00'
 
 ## Przygotowanie
 
-1. Owoce, jogurt oraz miód przełożyć do miski i dokładnie zblendować.
-2. Przełożyć do foremek do robienia lodów na patyczku i wstawić do zamrażarki na minimum 4h.
-3. Czekoladę rozpuścić w kąpieli wodnej wraz z olejem kokosowym i dobrze wymieszać, aż składniki się połączą.
-4. Zamrożone lody zamaczać w rozpuszczonej czekoladzie, poczekać, aż polewa stężeje.
+1. Owoce, jogurt oraz miód przełóż do miski i dokładnie zblenduj.
+2. Przełóż do foremek do robienia lodów na patyczku i wstaw do zamrażarki na co najmniej 4 godziny.
+3. Czekoladę rozpuść w kąpieli wodnej wraz z olejem kokosowym i dobrze wymieszaj, aż składniki się połączą.
+4. Zamrożone lody zamaczaj w rozpuszczonej czekoladzie, poczekaj, aż polewa stężeje.
 5. Gotowe, smacznego!
 
 ## Notatki

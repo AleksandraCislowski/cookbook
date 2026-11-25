@@ -45,14 +45,14 @@ publishedAt: '2026-10-11T18:15:58+02:00'
 
 ## Przygotowanie
 
-1. Kurczaka pokroić w kostkę lub paski.
-2. Marchewkę pokroić w cienkie słupki lub plasterki. Pak choi pokroić na mniejsze kawałki i dokładnie umyć między liśćmi.
-3. W miseczce wymieszać sos sojowy, wodę, miód, pastę gochujang, sok z limonki, olej sezamowy, sól i pieprz.
-4. Na patelni rozgrzać olej i smażyć kurczaka przez kilka minut, aż będzie złocisty.
-5. Dodać marchewkę, pak choi i przeciśnięty czosnek. Smażyć razem kilka minut, aż warzywa lekko zmiękną.
-6. Całość zalać przygotowanym sosem, wymieszać i zagotować.
-7. Mąkę ziemniaczaną wymieszać z wodą. Wlać na patelnię i gotować chwilę, aż sos zgęstnieje i oblepi kurczaka oraz warzywa.
-8. Podawać z ryżem albo kluskami.
+1. Kurczaka pokrój w kostkę lub paski.
+2. Marchewkę pokrój w cienkie słupki lub plasterki. Pak choi pokrój na mniejsze kawałki i dokładnie umyj między liśćmi.
+3. W miseczce wymieszaj sos sojowy, wodę, miód, pastę gochujang, sok z limonki, olej sezamowy, sól i pieprz.
+4. Na patelni rozgrzej olej i smaż kurczaka przez kilka minut, aż będzie złocisty.
+5. Dodaj marchewkę, pak choi i przeciśnięty czosnek. Smaż razem kilka minut, aż warzywa lekko zmiękną.
+6. Całość zalej przygotowanym sosem, wymieszaj i zagotuj.
+7. Mąkę ziemniaczaną wymieszaj z wodą. Wlej na patelnię i gotuj chwilę, aż sos zgęstnieje i oblepi kurczaka oraz warzywa.
+8. Podawaj z ryżem albo kluskami.
 9. Gotowe, smacznego!
 
 ## Notatki

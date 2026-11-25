@@ -53,16 +53,16 @@ publishedAt: '2026-10-11T18:17:14+02:00'
 
 ## Przygotowanie
 
-1. Piersi z kurczaka przekroić poziomo na cieńsze filety. Doprawić białym pieprzem, wymieszać z sosem sojowym i odstawić na około 10 minut.
-2. Cebulę pokroić w kostkę, a czosnek posiekać.
-3. Na patelni rozgrzać odrobinę oleju. Podsmażyć cebulę, dodać mrożone warzywa azjatyckie i smażyć kilka minut, a pod koniec dodać czosnek.
-4. Wymieszać ketchup, miód, ocet ryżowy, sos sojowy, sok z ananasa i wodę.
-5. Wlać sos do warzyw i zagotować. Podgrzewać chwilę, aż sos lekko zgęstnieje.
-6. Wszystkie składniki ciasta wymieszać na gładką masę.
-7. Kurczaka obtoczyć w mące, zanurzyć w cieście i pozwolić nadmiarowi spłynąć.
-8. Na osobnej patelni smażyć kurczaka partiami w rozgrzanym oleju, aż ciasto będzie złociste, a mięso usmażone w środku.
-9. Odłożyć kurczaka na kratkę lub ręcznik papierowy, następnie pokroić w paski.
-10. Podawać z ryżem i sosem z warzywami.
+1. Piersi z kurczaka przekrój poziomo na cieńsze filety. Dopraw białym pieprzem, wymieszaj z sosem sojowym i odstaw na około 10 minut.
+2. Cebulę pokrój w kostkę, a czosnek posiekaj.
+3. Na patelni rozgrzej odrobinę oleju. Podsmaż cebulę, dodaj mrożone warzywa azjatyckie i smaż kilka minut, a pod koniec dodaj czosnek.
+4. Wymieszaj ketchup, miód, ocet ryżowy, sos sojowy, sok z ananasa i wodę.
+5. Wlej sos do warzyw i zagotuj. Podgrzewaj chwilę, aż sos lekko zgęstnieje.
+6. Wszystkie składniki ciasta wymieszaj na gładką masę.
+7. Obtocz kurczaka w mące, zanurz w cieście i poczekaj, aż nadmiar ciasta spłynie.
+8. Na osobnej patelni smaż kurczaka partiami w rozgrzanym oleju, aż ciasto będzie złociste, a mięso usmażone w środku.
+9. Odłóż kurczaka na kratkę lub ręcznik papierowy, następnie pokrój w paski.
+10. Podawaj z ryżem i sosem z warzywami.
 11. Gotowe, smacznego!
 
 ## Notatki
