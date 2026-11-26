@@ -1,10 +1,12 @@
 # Zasady redagowania przepisów
 
-Notatki w przepisach mają być krótkie i treściwe.
+Notatki w przepisach zapisuj jako krótkie, treściwe zdania jedno po drugim w jednym akapicie, bez wypunktowań.
+
+W przepisach stosuj jedną listę „Składniki” i osobną listę „Przyprawy”. W „Składnikach” umieszczaj produkty tworzące danie, w tym bazę sosu i dodatki do podania. W „Przyprawach” zapisuj produkty używane głównie do doprawienia, np. sól, suche przyprawy i liście aromatyczne. Gdy przepis nie zawiera przypraw, pomiń tę sekcję. Obie listy zapisuj bez podsekcji typu „Kurczak”, „Sos” czy „Do podania”. W „Przygotowaniu” wskaż, kiedy i do czego użyć poszczególnych produktów.
 
 Każdy przepis kończ osobnym krokiem „Gotowe, smacznego!” w sekcji „Przygotowanie”.
 
-Opisy przepisów pisz krótko i naturalnie, zwykle w jednym zdaniu. Wybierz charakterystyczny smak, konsystencję lub zastosowanie potrawy, zamiast wyliczać składniki i powtarzać tytuł. Unikaj szablonowych sformułowań i nie dopisuj każdego składnika do opisu po zmianach w przepisie.
+W opisie przepisu powiedz wprost, co to za danie, zwykle w jednym krótkim zdaniu. Używaj prostego języka. Podaj główne składniki, sposób przygotowania lub podania, jeśli pomagają rozpoznać potrawę. Pomiń ozdobniki, hasła reklamowe i pełne wyliczenie składników.
 
 Zamiast skyru zawsze używaj jogurtu greckiego, również gdy przepis źródłowy podaje skyr waniliowy. Zachowuj podaną ilość i uwzględniaj zamianę w składnikach, opisie oraz przygotowaniu.
 
@@ -16,11 +18,13 @@ Tytuły przepisów zawsze zapisuj z poprawnymi polskimi znakami (ą, ć, ę, ł,
 
 Nie dodawaj w przepisach instrukcji rozgrzewania ani nagrzewania piekarnika na żadnym etapie. Podawaj wyłącznie instrukcję pieczenia w formie „Piecz X minut w temperaturze Y”, z czasem i temperaturą zgodnymi z metadanymi przepisu.
 
-Kategorie dobieraj według głównego zastosowania potrawy i używaj istniejących nazw kategorii. Grzanki i inne składniki podawane przede wszystkim jako uzupełnienie zup, sałatek lub dań przypisuj do „Dodatki”. Nie dodawaj „Przekąska” wyłącznie dlatego, że coś można też zjeść samodzielnie.
+Przy dodawaniu lub redagowaniu przepisu zawsze sprawdź oba pola, „category” i „cuisine”. Korzystaj z istniejących nazw i porównaj oznaczenia podobnych dań. Po zmianie składników lub sposobu przygotowania oceń ponownie zarówno kategorie, jak i przypisane kuchnie.
+
+W polu „category” wpisz najpierw kategorię odpowiadającą głównemu zastosowaniu potrawy, np. „Obiad”, a po przecinku dodaj uzasadnione kategorie opisujące skład, sposób przygotowania lub inne typowe zastosowanie, np. „Obiad, Z mięsem”. Grzanki i inne składniki podawane przede wszystkim jako uzupełnienie zup, sałatek lub dań przypisuj do „Dodatki”. Kategorię „Przekąska” stosuj, gdy podanie potrawy w tej roli jest dla niej typowe.
 
 Nowe nazwy kategorii i kuchni zawsze wymagają wcześniejszej zgody użytkownika. Jeśli żadna istniejąca nazwa nie pasuje, zapytaj o zgodę przed dodaniem nowej; nigdy nie twórz jej samodzielnie.
 
-Kuchnię dobieraj do charakteru całego dania, a nie pojedynczego składnika lub marki produktu. Przepis może mieć jedną lub więcej kuchni, jeśli jest to uzasadnione; zapisuj je po przecinku w polu „cuisine”, np. „Włoska, Fast food”. Nie dodawaj drugiej kuchni na siłę. „Fast food” może uzupełniać kuchnię narodową przy daniach takich jak pizza, kebab czy pita z gyrosem. Sama tortilla, panierka, nadziewana bułka, krótki czas przygotowania lub gotowy półprodukt nie wystarczają do przypisania „Fast food”. Kąski kalafiorowe i faszerowane bułki pozostają w kuchni „Domowa”. Dla dań bez wyraźnej inspiracji regionalnej stosuj „Domowa”, a dla współczesnych przeróbek i połączeń różnych kuchni — „Nowoczesna”.
+Kuchnię dobieraj na podstawie charakteru całego dania, jego techniki i profilu smakowego. Jeśli pasuje więcej niż jedna kuchnia, wpisz uzasadnione nazwy po przecinku w polu „cuisine”, np. „Włoska, Fast food”. „Fast food” może uzupełniać kuchnię narodową przy daniach takich jak pizza, kebab czy pita z gyrosem. Sama tortilla, panierka, nadziewana bułka, krótki czas przygotowania lub gotowy półprodukt nie wystarczają do przypisania „Fast food”. Kąski kalafiorowe i faszerowane bułki pozostają w kuchni „Domowa”. Dla dań bez wyraźnej inspiracji regionalnej stosuj „Domowa”. Współczesne przeróbki i połączenia różnych kuchni oznaczaj jako „Nowoczesna”. Jeśli danie ma też wyraźną inspirację regionalną, możesz dodać odpowiednią istniejącą kuchnię.
 
 Jeśli przepis zawiera bulion lub rosół, dodawaj kategorię „Z wczorajszego rosołu”.
 
