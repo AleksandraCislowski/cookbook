@@ -31,7 +31,7 @@ publishedAt: '2026-11-14T07:31:49+01:00'
 ### Sos cydrowo-pomidorowy
 
 - 150ml cydru jabłkowego
-- 200g passaty pomidorowej
+- 200g krojonych pomidorów z puszki
 - 1 łyżka cukru
 - 1 łyżka słodkiej papryki
 - 1/2 łyżeczki soli
@@ -58,7 +58,7 @@ publishedAt: '2026-11-14T07:31:49+01:00'
 1. Schab osusz. Wymieszaj słodką paprykę, majeranek, czosnek granulowany, sól i pieprz, a następnie dokładnie natrzyj nimi schab.
 2. Przełóż mięso do misy Ninja Cooker i włącz program Slow Cook - High na 4 godziny.
 3. Miękkie mięso poszarp dwoma widelcami i pozostaw w misie razem z powstałymi sokami.
-4. Dodaj cydr, passatę, cukier i przyprawy przeznaczone do sosu. Wymieszaj z poszarpanym mięsem i włącz ponownie Slow Cook - High na 1 godzinę.
+4. Dodaj cydr, krojone pomidory z puszki, cukier i przyprawy przeznaczone do sosu. Wymieszaj z poszarpanym mięsem i włącz ponownie Slow Cook - High na 1 godzinę.
 5. Kapustę cienko poszatkuj, marchewkę zetrzyj na tarce, a cebulę pokrój w cienkie piórka.
 6. Jogurt wymieszaj z majonezem, musztardą i octem. Połącz z warzywami i dopraw surówkę solą oraz pieprzem do smaku.
 7. Bułki przekrój i zrumień od środka na suchej patelni.
