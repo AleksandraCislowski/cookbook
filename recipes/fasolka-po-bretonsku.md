@@ -1,7 +1,7 @@
 ---
 title: 'Fasolka po bretońsku'
 slug: fasolka-po-bretonsku
-description: Gęsta, rozgrzewająca fasolka po bretońsku z kiełbasą i aromatyczną passatą.
+description: Fasola duszona w wolnowarze z kiełbasą i papryką w sosie pomidorowym.
 category: Obiad, Z mięsem, Ninja Cooker
 cuisine: Polska
 prepTime:
@@ -24,7 +24,7 @@ publishedAt: '2026-08-09T15:42:35+02:00'
 - 1 duży pomidor
 - 1 duża czerwona cebula
 - 250g czerwonej papryki
-- 500g passaty pomidorowej
+- 500g krojonych pomidorów z puszki
 - 200ml wody
 - 30ml keczupu
 
@@ -42,7 +42,7 @@ publishedAt: '2026-08-09T15:42:35+02:00'
 1. Fasolę odsącz i przepłucz, następnie wrzuć do garnka.
 2. Dodaj pokrojoną w plastry kiełbasę.
 3. Dodaj pokrojoną w kostkę cebulę, paprykę oraz pomidora.
-4. Dodaj passatę pomidorową, wodę, keczup oraz przyprawy i dobrze wymieszaj.
+4. Dodaj krojone pomidory z puszki, wodę, keczup oraz przyprawy i dobrze wymieszaj.
 5. Wstaw do Ninja Cooker na program Slow Cook High (4 godziny).
 6. Gotowe, smacznego!
 

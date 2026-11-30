@@ -24,7 +24,7 @@ publishedAt: '2026-07-06T06:27:18+02:00'
 - 1kg mięsa mielonego wieprzowego lub wołowego
 - 1 cebula
 - 2 ząbki czosnku
-- 400g passaty pomidorowej
+- 400g krojonych pomidorów z puszki
 - 2 łyżki koncentratu pomidorowego lub keczupu
 
 ### Sos beszamelowy
@@ -47,7 +47,7 @@ publishedAt: '2026-07-06T06:27:18+02:00'
 ## Przygotowanie
 
 1. Podsmaż mięso z cebulą pokrojoną w kostkę i czosnkiem przeciśniętym przez praskę. Dopraw do smaku.
-2. Dodaj passatę pomidorową i koncentrat pomidorowy lub keczup. Gotuj chwilę, a potem zdejmij sos z ognia.
+2. Dodaj krojone pomidory z puszki oraz koncentrat pomidorowy lub keczup. Gotuj chwilę, a potem zdejmij sos z ognia.
 3. W rondelku rozpuść masło i dodaj mąkę. Podsmaż krótko, aż mąka lekko się zrumieni. Stopniowo dolewaj mleko, cały czas energicznie mieszając, żeby nie powstały grudki. Dopraw solą, pieprzem i gałką muszkatołową.
 4. Na blaszkę wyłóż odrobinę sosu beszamelowego, a następnie ułóż warstwę makaronu. Na makaron wyłóż część mięsa z sosem pomidorowym.
 5. Posyp mięso warstwą sera i polej sosem beszamelowym.

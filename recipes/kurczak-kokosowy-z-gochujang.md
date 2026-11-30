@@ -22,7 +22,7 @@ publishedAt: '2026-11-25T22:14:00+01:00'
 - 4 piersi z kurczaka
 - 4 ząbki czosnku
 - 1 szalotka
-- 2 łyżki pasty gochujang
+- 1 łyżka pasty gochujang
 - 1 łyżka keczupu
 - 500ml mleczka kokosowego
 

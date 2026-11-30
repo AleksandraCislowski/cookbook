@@ -22,7 +22,7 @@ publishedAt: '2026-07-19T19:25:29+02:00'
 - 320g makaronu orzo (inna nazwa: risoni)
 - 100g pomidorków koktajlowych
 - 230g fasoli białej lub czerwonej
-- 390g passaty pomidorowej
+- 400g krojonych pomidorów z puszki
 - 100g szpinaku
 - 1 czerwona cebula
 - 2 ząbki czosnku
@@ -39,9 +39,9 @@ publishedAt: '2026-07-19T19:25:29+02:00'
 ## Przygotowanie
 
 1. Cebulę posiekaj w drobną kostkę, podsmaż na odrobinie oliwy z czosnkiem przeciśniętym przez praskę oraz keczupem.
-2. Dodaj pokrojone w kawałki pomidory. Dopraw solą, pieprzem i papryką według uznania.
+2. Dodaj pokrojone pomidorki koktajlowe. Dopraw solą, pieprzem i papryką według uznania.
 3. Dodaj suchy makaron orzo oraz fasolę, dalej podsmażaj.
-4. Dodaj passatę pomidorową oraz szpinak i dobrze wymieszaj.
+4. Dodaj krojone pomidory z puszki oraz szpinak i dobrze wymieszaj.
 5. Następnie dolej bulion i gotuj na małym ogniu około 8 minut, cały czas mieszając, aż makaron napęcznieje i wchłonie cały płyn.
 6. Gotowe, smacznego!
 

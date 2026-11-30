@@ -25,7 +25,7 @@ publishedAt: '2026-08-09T15:42:25+02:00'
 - 1 ogórek konserwowy
 - 1 duża czerwona cebula
 - 2 ząbki czosnku
-- 500ml passaty pomidorowej
+- ok. 500g krojonych pomidorów z puszki
 - 200ml wody
 - 1 łyżeczka musztardy
 
@@ -50,7 +50,7 @@ publishedAt: '2026-08-09T15:42:25+02:00'
 1. Do garnka wrzuć mięso pokrojone w kostkę.
 2. Dodaj pokrojoną w większe kawałki paprykę oraz pieczarki pokrojone w plastry.
 3. Dodaj pokrojoną w kostkę cebulę oraz ogórek konserwowy.
-4. Dodaj czosnek przeciśnięty przez praskę, passatę pomidorową, wodę oraz musztardę.
+4. Dodaj czosnek przeciśnięty przez praskę, krojone pomidory z puszki, wodę oraz musztardę.
 5. Dodaj przyprawy według uznania i zamieszaj całość.
 6. Wstaw do Ninja Cooker na program Slow Cook Low (8 godzin).
 7. Mąkę rozrób w 2 łyżkach zimnej wody. Gulasz przełóż do garnka, dodaj zawiesinę i zagotuj, mieszając, aż sos zgęstnieje.

@@ -24,7 +24,7 @@ publishedAt: '2026-11-12T06:24:45+01:00'
 - 2 papryki
 - 1 czerwona cebula
 - 200ml wody
-- 400g passaty pomidorowej
+- 400g krojonych pomidorów z puszki
 - mąka pszenna do zagęszczenia sosu
 
 ## Przyprawy
@@ -39,7 +39,7 @@ publishedAt: '2026-11-12T06:24:45+01:00'
 1. Kaszę gryczaną ugotuj zgodnie z instrukcją na opakowaniu i odcedź.
 2. Cebulę obierz i pokrój w kostkę. Papryki oczyść z gniazd nasiennych i pokrój w kawałki. Białą kiełbasę pokrój w grube plasterki.
 3. Kiełbasę podsmaż na głębokiej patelni, aż się zarumieni. Dodaj cebulę i papryki, smaż razem, mieszając, aż warzywa lekko zmiękną.
-4. Wlej większość z 200ml wody, a resztę zostaw do rozrobienia mąki. Dodaj passatę pomidorową, sól, pieprz, majeranek i słodką paprykę. Duś na małym ogniu, aż papryka zmięknie, a kiełbasa będzie ugotowana w środku.
+4. Wlej większość z 200ml wody, a resztę zostaw do rozrobienia mąki. Dodaj krojone pomidory z puszki, sól, pieprz, majeranek i słodką paprykę. Duś na małym ogniu, aż papryka zmięknie, a kiełbasa będzie ugotowana w środku.
 5. Mąkę rozrób z pozostałą zimną wodą na gładką zawiesinę. Dodawaj stopniowo do sosu, mieszając, aż uzyskasz pożądaną gęstość. Gotuj jeszcze kilka minut i dopraw do smaku.
 6. Kaszę podziel na 4 porcje i podawaj z sosem oraz kiełbasą.
 7. Gotowe, smacznego!

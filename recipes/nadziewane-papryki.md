@@ -1,7 +1,7 @@
 ---
 title: 'Nadziewane papryki'
 slug: nadziewane-papryki
-description: Nadziewane papryki z mięsem mielonym, passatą pomidorową i kremowym serkiem w środku, zapiekane w Ninja Cooker pod warstwą sera.
+description: Papryki z farszem z mięsa mielonego, krojonych pomidorów i serka topionego, zapiekane pod warstwą sera.
 category: Obiad, Ninja Cooker, Z mięsem
 cuisine: Domowa
 prepTime:
@@ -21,7 +21,7 @@ publishedAt: '2026-06-23T07:09:57+02:00'
 
 - 4 duże papryki
 - 500g mięsa mielonego wieprzowego lub wołowego
-- 250g passaty pomidorowej
+- 250g krojonych pomidorów z puszki
 - 150g kukurydzy
 - 100g serka topionego
 - 1 czerwona cebula
@@ -40,7 +40,7 @@ publishedAt: '2026-06-23T07:09:57+02:00'
 1. Odetnij wierzch każdej z papryk, tworząc „czapeczki”.
 2. Wydrąż papryki z gniazd nasiennych.
 3. Na rozgrzanej patelni podsmaż mięso wraz z przyprawami (ilości według uznania), kukurydzą, cebulą pokrojoną w kostkę i czosnkiem przeciśniętym przez praskę.
-4. Dodaj passatę pomidorową, doprowadź do wrzenia i gotuj krótko.
+4. Dodaj krojone pomidory z puszki, doprowadź do wrzenia i gotuj, aż farsz lekko zgęstnieje.
 5. Papryki nadziej mięsem do połowy wysokości, następnie połóż kawałek serka topionego i dołóż drugą połowę farszu.
 6. Posyp serem w wiórkach i załóż na wierzch „czapeczki”.
 7. Rozgrzewaj Ninja Cooker przez 5 minut w temperaturze 200°C w programie Air Crisp.
