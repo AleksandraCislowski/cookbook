@@ -12,7 +12,7 @@ restTime:
 passiveTime: 240
 passiveTimeLabel: Slow Cook (wolnowar)
 advanceNotice:
-servings: 5
+servings: 4
 image: duszona-kapusta-z-miesem-i-warzywami.jpg
 publishedAt: '2026-11-30T19:24:20+01:00'
 ---
