@@ -31,3 +31,5 @@ Jeśli przepis zawiera bulion lub rosół, dodawaj kategorię „Z wczorajszego 
 Dania bez mięsa zawsze oznaczaj kategorią „Wegetariańskie”, z wyjątkiem deserów. Sam bulion lub rosół nie wyklucza kategorii „Wegetariańskie” w tej książce kucharskiej.
 
 Liczby i symbole jednostek zapisuj bez odstępu, np. „500g”, „250ml”, „2cm”, „10min”, „190°C”. Zachowuj odstępy przed pełnymi słowami, np. „2 łyżki”, „10 minut”.
+
+Jeśli ilość przyprawy wymaga ułamka, używaj zapisu z ukośnikiem, np. „1/2 łyżeczki pieprzu”.
