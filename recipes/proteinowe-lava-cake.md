@@ -3,7 +3,7 @@ title: 'Proteinowe lava cake'
 slug: proteinowe-lava-cake
 description: Mocno kakaowe ciastka z serka wiejskiego z kremowym środkiem i orzechową polewą.
 category: Deser, Proteinowe, Blender
-cuisine: Francuska
+cuisine: Francuska, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 30

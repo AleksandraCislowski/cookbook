@@ -3,7 +3,7 @@ title: 'Tiramisu'
 slug: tiramisu
 description: Lekkie proteinowe tiramisu z kremem twarogowo-waniliowym, kakao i biszkoptami nasączonymi kawą.
 category: Deser, Proteinowe, Blender
-cuisine: Włoska
+cuisine: Włoska, Nowoczesna
 prepTime: 15
 cookTime:
 bakeTime:

@@ -3,7 +3,7 @@ title: 'Sałatka arbuzowa'
 slug: salatka-arbuzowa
 description: Orzeźwiająca sałatka z arbuza, awokado i fety, doprawiona cytrynowym dressingiem i świeżą miętą.
 category: Obiad, Wegetariańskie, Sałatka
-cuisine: Nowoczesna
+cuisine: Nowoczesna, Grecka
 prepTime: 20
 cookTime:
 bakeTime:

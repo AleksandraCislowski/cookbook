@@ -12,7 +12,7 @@ restTime:
 passiveTime: 720
 passiveTimeLabel: Slow Cook (wolnowar)
 advanceNotice:
-servings:
+servings: 15
 image: bigos.jpg
 publishedAt: '2026-12-08T11:45:25+01:00'
 ---

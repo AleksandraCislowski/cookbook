@@ -3,7 +3,7 @@ title: 'Sushi babeczki'
 slug: sushi-babeczki
 description: Mini sushi w formie babeczek z ryżem, łososiem i warzywami.
 category: Obiad, Przekąska, Ninja Cooker, Z rybą
-cuisine: Azjatycka
+cuisine: Azjatycka, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 7

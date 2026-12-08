@@ -3,7 +3,7 @@ title: 'Pieczona feta z figami i szynką parmeńską'
 slug: pieczona-feta-z-figami-i-szynka-parmenska
 description: Feta zapiekana ze świeżymi figami, szynką parmeńską, miodem i rozmarynem, podawana z ulubionym pieczywem.
 category: Śniadanie, Przekąska, Z mięsem
-cuisine: Domowa
+cuisine: Grecka, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 15

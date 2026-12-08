@@ -3,7 +3,7 @@ title: 'Brownie proteinowe'
 slug: brownie-proteinowe
 description: Proteinowe brookie z wilgotną warstwą brownie, ciasteczkowym wierzchem i kawałkami czekolady.
 category: Deser, Proteinowe
-cuisine: Amerykańska
+cuisine: Amerykańska, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 30

@@ -3,7 +3,7 @@ title: 'Pierożki w stylu azjatyckim'
 slug: pierozki-w-stylu-azjatyckim
 description: Chrupiące pierożki z papieru ryżowego z aromatycznym farszem, podawane z sosem sojowym albo orzechowym.
 category: Obiad, Przekąska, Z mięsem
-cuisine: Azjatycka
+cuisine: Azjatycka, Nowoczesna
 prepTime: 45
 cookTime:
 bakeTime:

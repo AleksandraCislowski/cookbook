@@ -3,7 +3,7 @@ title: 'Sushi warstwowe'
 slug: sushi-warstwowe
 description: Warstwowe sushi z wędzonym łososiem i kremowym serkiem, krojone na małe kawałki.
 category: Obiad, Przekąska, Ninja Cooker, Z rybą
-cuisine: Azjatycka
+cuisine: Azjatycka, Nowoczesna
 prepTime: 20
 cookTime:
 bakeTime:

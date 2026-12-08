@@ -3,7 +3,7 @@ title: 'Kurczak gochujang z sosem bazyliowym'
 slug: kurczak-gochujang-z-sosem-bazyliowym
 description: Pikantno-słodki kurczak z pastą gochujang, podany na makaronie lub kluskach w kremowym sosie bazyliowym.
 category: Obiad, Z mięsem, Proteinowe, Blender
-cuisine: Azjatycka
+cuisine: Azjatycka, Nowoczesna
 prepTime:
 cookTime: 25
 bakeTime:

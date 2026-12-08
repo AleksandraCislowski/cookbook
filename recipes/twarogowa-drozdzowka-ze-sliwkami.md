@@ -3,7 +3,7 @@ title: 'Twarogowe drożdżówki ze śliwkami'
 slug: twarogowa-drozdzowka-ze-sliwkami
 description: Proteinowe bułeczki twarogowe ze słodką masą twarogową i śliwkami z cynamonem oraz limonką.
 category: Deser, Przekąska, Proteinowe
-cuisine: Domowa
+cuisine: Polska, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 45

@@ -3,7 +3,7 @@ title: 'Knysza z kurczakiem'
 slug: knysza-z-kurczakiem
 description: Domowa knysza z kurczakiem, soczystymi warzywami i chrupiącym sezamowym spodem.
 category: Obiad, Z mięsem
-cuisine: Fast food
+cuisine: Polska, Fast food
 prepTime:
 cookTime:
 bakeTime: 18

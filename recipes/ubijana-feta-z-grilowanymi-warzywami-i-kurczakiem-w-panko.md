@@ -3,7 +3,7 @@ title: 'Ubijana feta z pieczonymi warzywami i schabem w panko'
 slug: ubijana-feta-z-grilowanymi-warzywami-i-kurczakiem-w-panko
 description: Kremowa ubijana feta z pieczonymi warzywami i złocistym schabem w panko.
 category: Obiad, Z mięsem, Blender
-cuisine: Grecka
+cuisine: Grecka, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 45

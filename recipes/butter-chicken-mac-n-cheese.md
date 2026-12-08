@@ -3,7 +3,7 @@ title: "Butter chicken Mac 'n' Cheese"
 slug: butter-chicken-mac-n-cheese
 description: Muszelki z kurczakiem w kremowym sosie pomidorowo-serowym z aromatycznymi indyjskimi przyprawami.
 category: Obiad, Z mięsem, Proteinowe, Ninja Cooker
-cuisine: Indyjska
+cuisine: Indyjska, Nowoczesna
 prepTime:
 cookTime:
 bakeTime:

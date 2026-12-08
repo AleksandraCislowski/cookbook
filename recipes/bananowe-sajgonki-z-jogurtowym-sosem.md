@@ -3,7 +3,7 @@ title: 'Bananowe sajgonki z jogurtowym sosem'
 slug: bananowe-sajgonki-z-jogurtowym-sosem
 description: Słodkie bananowe sajgonki w chrupiącym ryżowym cieście, podawane z kremowym jogurtowym sosem o cynamonowym aromacie.
 category: Deser, Przekąska, Ninja Cooker
-cuisine: Azjatycka
+cuisine: Azjatycka, Nowoczesna
 prepTime:
 cookTime:
 bakeTime: 16

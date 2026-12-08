@@ -3,7 +3,7 @@ title: 'Kluski dyniowe'
 slug: kluski-dyniowe
 description: Proste kluski dyniowe z purée z dyni i mąki pszennej, dobre jako baza do sosów albo dodatek do obiadu.
 category: Dodatki, Wegetariańskie
-cuisine: Polska
+cuisine: Polska, Nowoczesna
 prepTime: 30
 cookTime:
 bakeTime:

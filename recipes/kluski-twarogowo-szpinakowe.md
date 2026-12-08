@@ -3,7 +3,7 @@ title: 'Kluski twarogowo-szpinakowe'
 slug: kluski-twarogowo-szpinakowe
 description: Delikatne zielone kluski z twarogiem i szpinakiem, dobre na szybki obiad albo do zamrożenia na później.
 category: Dodatki, Wegetariańskie, Proteinowe, Blender
-cuisine: Polska
+cuisine: Polska, Nowoczesna
 prepTime:
 cookTime: 3
 bakeTime:

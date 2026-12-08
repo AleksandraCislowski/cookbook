@@ -3,7 +3,7 @@ title: 'Kluski twarogowo-groszkowe'
 slug: kluski-twarogowo-groszkowe
 description: Delikatne kluski z zielonego groszku i twarogu, gotowe w kilka minut.
 category: Dodatki, Proteinowe, Wegetariańskie, Blender
-cuisine: Polska
+cuisine: Polska, Nowoczesna
 prepTime:
 cookTime: 2
 bakeTime:
