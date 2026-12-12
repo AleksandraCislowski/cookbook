@@ -1,8 +1,12 @@
 # Zasady redagowania przepisów
 
+Zdjęcia i ilustracje do przepisów generuj wyłącznie na wyraźną prośbę użytkownika. Jeśli brakuje zdjęcia, pozostaw przepis bez niego.
+
 Notatki w przepisach zapisuj jako krótkie, treściwe zdania jedno po drugim w jednym akapicie, bez wypunktowań.
 
 W przepisach stosuj jedną listę „Składniki” i osobną listę „Przyprawy”. W „Składnikach” umieszczaj produkty tworzące danie, w tym bazę sosu i dodatki do podania. W „Przyprawach” zapisuj produkty używane głównie do doprawienia, np. sól, suche przyprawy i liście aromatyczne. Gdy przepis nie zawiera przypraw, pomiń tę sekcję. Obie listy zapisuj bez podsekcji typu „Kurczak”, „Sos” czy „Do podania”. W „Przygotowaniu” wskaż, kiedy i do czego użyć poszczególnych produktów.
+
+Domyślnie podawaj przyprawy bez ilości, również w krokach przygotowania. Zachowuj ilości, które użytkowniczka sama wpisała w przepisie lub wyraźnie poleciła dodać. Ułamki zapisuj wtedy z ukośnikiem, np. „1/2 łyżeczki pieprzu”.
 
 Każdy przepis kończ osobnym krokiem „Gotowe, smacznego!” w sekcji „Przygotowanie”.
 
@@ -24,12 +28,10 @@ W polu „category” wpisz najpierw kategorię odpowiadającą głównemu zasto
 
 Nowe nazwy kategorii i kuchni zawsze wymagają wcześniejszej zgody użytkownika. Jeśli żadna istniejąca nazwa nie pasuje, zapytaj o zgodę przed dodaniem nowej; nigdy nie twórz jej samodzielnie.
 
-Kuchnię dobieraj na podstawie charakteru całego dania, jego techniki i profilu smakowego. Jeśli pasuje więcej niż jedna kuchnia, wpisz uzasadnione nazwy po przecinku w polu „cuisine”, np. „Włoska, Fast food”. „Fast food” może uzupełniać kuchnię narodową przy daniach takich jak pizza, kebab czy pita z gyrosem. Sama tortilla, panierka, nadziewana bułka, krótki czas przygotowania lub gotowy półprodukt nie wystarczają do przypisania „Fast food”. Kąski kalafiorowe i faszerowane bułki pozostają w kuchni „Domowa”. Dla dań bez wyraźnej inspiracji regionalnej stosuj „Domowa”. Współczesne przeróbki i połączenia różnych kuchni oznaczaj jako „Nowoczesna”. Jeśli danie ma też wyraźną inspirację regionalną, możesz dodać odpowiednią istniejącą kuchnię.
+W polu „cuisine” zawsze wpisuj co najmniej dwie istniejące nazwy kuchni, oddzielone przecinkami, np. „Włoska, Nowoczesna”. Dobieraj je na podstawie charakteru całego dania, jego techniki i profilu smakowego. „Fast food” może uzupełniać kuchnię narodową przy daniach takich jak pizza, kebab czy pita z gyrosem. Sama tortilla, panierka, nadziewana bułka, krótki czas przygotowania lub gotowy półprodukt nie wystarczają do przypisania „Fast food”. Kąski kalafiorowe, faszerowane bułki i inne dania bez wyraźnej inspiracji regionalnej oznaczaj jako „Domowa” wraz z drugim pasującym oznaczeniem. Współczesne przeróbki i połączenia różnych kuchni oznaczaj jako „Nowoczesna”. Uwzględnij również odpowiednią kuchnię regionalną, gdy danie wyraźnie do niej nawiązuje.
 
 Jeśli przepis zawiera bulion lub rosół, dodawaj kategorię „Z wczorajszego rosołu”.
 
 Dania bez mięsa zawsze oznaczaj kategorią „Wegetariańskie”, z wyjątkiem deserów. Sam bulion lub rosół nie wyklucza kategorii „Wegetariańskie” w tej książce kucharskiej.
 
 Liczby i symbole jednostek zapisuj bez odstępu, np. „500g”, „250ml”, „2cm”, „10min”, „190°C”. Zachowuj odstępy przed pełnymi słowami, np. „2 łyżki”, „10 minut”.
-
-Jeśli ilość przyprawy wymaga ułamka, używaj zapisu z ukośnikiem, np. „1/2 łyżeczki pieprzu”.

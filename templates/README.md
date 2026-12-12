@@ -23,9 +23,9 @@ public/images/recipes/recipe-name.jpg
 The script is safer than copying the template manually because it keeps the slug
 and markdown filename aligned.
 
-Set `cuisine` to one cuisine, or separate multiple cuisines with commas when
-appropriate, for example `cuisine: Włoska, Fast food`. Each cuisine is shown and
-filtered separately; a single cuisine is enough for most recipes.
+Set `cuisine` to at least two applicable cuisine names from the existing list,
+separated by commas, for example `cuisine: Włoska, Nowoczesna`. Each cuisine is
+shown and filtered separately.
 
 After adding the source image, optimize it:
 
