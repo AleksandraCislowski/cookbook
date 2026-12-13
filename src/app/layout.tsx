@@ -6,6 +6,7 @@ import {
   SITE_DESCRIPTION,
   SITE_NAME,
 } from '@/utils/site';
+import { ScrollToTop } from '@/components/ScrollToTop';
 import { Providers } from './providers';
 import './globals.css';
 
@@ -66,7 +67,10 @@ export default function RootLayout({
   return (
     <html lang='pl' className={`${bodyFont.variable} ${headingFont.variable}`}>
       <body>
-        <Providers>{children}</Providers>
+        <Providers>
+          {children}
+          <ScrollToTop />
+        </Providers>
       </body>
     </html>
   );

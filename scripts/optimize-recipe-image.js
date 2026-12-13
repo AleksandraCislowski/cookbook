@@ -75,8 +75,9 @@ function updateRecipeImageField(recipePath, imageFilename) {
   }
 
   const recipeContent = fs.readFileSync(recipePath, "utf8");
-  const updatedRecipeContent = recipeContent.match(/^image:\s*.*$/m)
-    ? recipeContent.replace(/^image:\s*.*$/m, `image: ${imageFilename}`)
+  const imageField = /^image:.*$/m;
+  const updatedRecipeContent = imageField.test(recipeContent)
+    ? recipeContent.replace(imageField, `image: ${imageFilename}`)
     : recipeContent.replace(/^---\s*\n/, `---\nimage: ${imageFilename}\n`);
 
   if (updatedRecipeContent !== recipeContent) {
