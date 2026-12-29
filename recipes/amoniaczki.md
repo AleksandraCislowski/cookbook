@@ -38,3 +38,7 @@ publishedAt: '2026-12-25T09:21:34+01:00'
 6. Piecz 10 minut w temperaturze 180°C, aż ciastka wyrosną i lekko się zarumienią.
 7. Po kilku minutach przełóż ciastka na kratkę i zostaw do ostygnięcia.
 8. Gotowe, smacznego!
+
+## Notatki
+
+Podczas pieczenia amoniaczków w kuchni może się unosić ostry zapach amoniaku. To normalne. Po wystudzeniu ciasteczek zapach znika.
