@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import { DM_Sans, Fraunces } from 'next/font/google';
 import {
   getAbsoluteUrl,
   getSiteUrl,
@@ -8,18 +7,9 @@ import {
 } from '@/utils/site';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { Providers } from './providers';
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/fraunces';
 import './globals.css';
-
-const bodyFont = DM_Sans({
-  subsets: ['latin', 'latin-ext'],
-  variable: '--font-body',
-});
-
-const headingFont = Fraunces({
-  subsets: ['latin', 'latin-ext'],
-  variable: '--font-heading',
-  weight: ['700', '800'],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -65,7 +55,7 @@ export default function RootLayout({
   children: React.ReactNode;
   }>) {
   return (
-    <html lang='pl' className={`${bodyFont.variable} ${headingFont.variable}`}>
+    <html lang='pl'>
       <body>
         <Providers>
           {children}

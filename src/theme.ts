@@ -1,9 +1,9 @@
 import { alpha, createTheme } from "@mui/material/styles";
 
 const headingFontFamily =
-  'var(--font-heading), "Fraunces", Georgia, "Times New Roman", serif';
+  '"Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif';
 const bodyFontFamily =
-  'var(--font-body), "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+  '"DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
 
 export const appColors = {
   ink: "#172033",
