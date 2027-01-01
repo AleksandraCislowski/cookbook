@@ -27,7 +27,7 @@ type RecipeActionsProps = {
   ingredientGroups?: Recipe['ingredientGroups'];
   printTitle?: string;
   spiceGroups?: Recipe['spiceGroups'];
-  steps?: string[];
+  steps?: Recipe['steps'];
 };
 
 type ShoppingListItem = {

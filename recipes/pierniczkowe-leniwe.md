@@ -13,7 +13,7 @@ passiveTime:
 passiveTimeLabel:
 advanceNotice:
 servings: 4
-image: pierniczkowe-leniwe.png
+image: pierniczkowe-leniwe.jpg
 publishedAt: '2026-12-28T19:41:04+01:00'
 ---
 

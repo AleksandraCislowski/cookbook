@@ -8,7 +8,7 @@ import {
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { Providers } from './providers';
 import '@fontsource-variable/dm-sans';
-import '@fontsource-variable/fraunces';
+import '@fontsource-variable/source-serif-4';
 import './globals.css';
 
 export const metadata: Metadata = {

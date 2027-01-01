@@ -27,7 +27,7 @@ export type Recipe = {
     title: string;
     items: string[];
   }[];
-  steps: string[];
+  steps: { label: string; text: string }[];
   note: string;
   addedDate: string;
 };
@@ -227,6 +227,17 @@ function readListItems(section: string) {
     .filter((value): value is string => Boolean(value));
 }
 
+function readSteps(section: string): Recipe['steps'] {
+  const steps: Recipe['steps'] = [];
+  for (const line of section.split('\n')) {
+    const match = line.trim().match(/^(?:[-*]|(\d+[a-z]?)\.)\s+(.+)$/);
+    if (match) {
+      steps.push({ label: match[1] ?? String(steps.length + 1), text: match[2] });
+    }
+  }
+  return steps;
+}
+
 function readGroupedListItems(section: string) {
   const groups: Recipe['ingredientGroups'] = [];
   let currentGroup: Recipe['ingredientGroups'][number] = {
@@ -315,7 +326,7 @@ function parseRecipeFile(filename: string): Recipe {
     ingredientGroups,
     spices: spiceGroups.flatMap((group) => group.items),
     spiceGroups,
-    steps: readListItems(getSection(markdown, 'Przygotowanie')),
+    steps: readSteps(getSection(markdown, 'Przygotowanie')),
     note: readNote(markdown),
     addedDate: readRequiredString(frontmatter, 'publishedAt'),
   };

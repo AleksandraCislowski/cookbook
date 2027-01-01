@@ -28,7 +28,7 @@ type CookingModeProps = {
   ingredientGroups: Recipe['ingredientGroups'];
   recipeTitle: string;
   spices: string[];
-  steps: string[];
+  steps: Recipe['steps'];
 };
 
 export function CookingMode({
@@ -141,7 +141,7 @@ export function CookingMode({
                   spacing={2}
                 >
                   <Typography fontWeight={800}>
-                    Krok {currentStepIndex + 1} z {steps.length}
+                    Krok {currentStep?.label} z {steps[steps.length - 1]?.label}
                   </Typography>
                   <Button
                     size='small'
@@ -175,7 +175,7 @@ export function CookingMode({
                     overflowWrap: 'break-word',
                   }}
                 >
-                  {currentStep}
+                  {currentStep?.text}
                 </Typography>
               </Box>
 

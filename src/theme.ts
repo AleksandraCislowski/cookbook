@@ -1,7 +1,7 @@
 import { alpha, createTheme } from "@mui/material/styles";
 
 const headingFontFamily =
-  '"Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif';
+  '"Source Serif 4 Variable", "Source Serif 4", Georgia, "Times New Roman", serif';
 const bodyFontFamily =
   '"DM Sans Variable", "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
 

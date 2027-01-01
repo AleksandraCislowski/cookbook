@@ -90,7 +90,7 @@ function getRecipeJsonLd(recipe: Recipe) {
     recipeIngredient: [...recipe.ingredients, ...recipe.spices],
     recipeInstructions: recipe.steps.map((step) => ({
       '@type': 'HowToStep',
-      text: step,
+      text: step.text,
     })),
   };
 }
@@ -250,11 +250,17 @@ export default async function RecipePage({ params }: RecipePageProps) {
                 {recipe.steps.map((step, index) => (
                   <Typography
                     component='li'
-                    key={`${step}-${index}`}
+                    key={`${step.label}-${index}`}
+                    value={parseInt(step.label, 10)}
                     color='text.secondary'
-                    sx={{ pl: 0.5 }}
+                    sx={{
+                      pl: 0.5,
+                      '&::marker': /[a-z]$/.test(step.label)
+                        ? { content: `"${step.label}. "` }
+                        : undefined,
+                    }}
                   >
-                    {step}
+                    {step.text}
                   </Typography>
                 ))}
               </Stack>
